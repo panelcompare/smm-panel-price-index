@@ -1,32 +1,32 @@
 {
   "panels": {
-    "total": 200,
-    "active": 185
+    "total": 204,
+    "active": 191
   },
   "catalogue": {
     "platforms": 43,
     "canonicalServices": 182,
-    "offerings": 309992
+    "offerings": 315263
   },
   "prices": {
     "currency": "USD",
-    "cheapestPer1000": 0.001375,
+    "cheapestPer1000": 0.00144,
     "lowestListedPer1000": 0.0001,
-    "meanOfServiceMediansPer1000": 59.94283640761058
+    "meanOfServiceMediansPer1000": 59.8958287842938
   },
   "reviews": {
-    "approved": 19
+    "approved": 34
   },
-  "lastUpdated": "2026-12-14T09:32:14.000Z",
+  "lastUpdated": "2026-12-15T15:32:06.000Z",
   "platforms": [
     {
       "slug": "instagram",
       "name": "Instagram",
       "url": "https://panelcompare.com/services/instagram",
       "services": 15,
-      "offerings": 64570,
-      "panelsSelling": 114,
-      "cheapestPer1000": 0.001375,
+      "offerings": 65514,
+      "panelsSelling": 118,
+      "cheapestPer1000": 0.00144,
       "lowestListedPer1000": 0.0001
     },
     {
@@ -34,9 +34,9 @@
       "name": "TikTok",
       "url": "https://panelcompare.com/services/tiktok",
       "services": 9,
-      "offerings": 44744,
-      "panelsSelling": 110,
-      "cheapestPer1000": 0.006,
+      "offerings": 45593,
+      "panelsSelling": 114,
+      "cheapestPer1000": 0.0072,
       "lowestListedPer1000": 0.0001
     },
     {
@@ -44,8 +44,8 @@
       "name": "YouTube",
       "url": "https://panelcompare.com/services/youtube",
       "services": 12,
-      "offerings": 44195,
-      "panelsSelling": 106,
+      "offerings": 44877,
+      "panelsSelling": 110,
       "cheapestPer1000": 0.14,
       "lowestListedPer1000": 0.0001
     },
@@ -54,9 +54,9 @@
       "name": "Facebook",
       "url": "https://panelcompare.com/services/facebook",
       "services": 10,
-      "offerings": 39854,
-      "panelsSelling": 103,
-      "cheapestPer1000": 0.0206,
+      "offerings": 40487,
+      "panelsSelling": 107,
+      "cheapestPer1000": 0.0208,
       "lowestListedPer1000": 0.005
     },
     {
@@ -64,8 +64,8 @@
       "name": "X (Twitter)",
       "url": "https://panelcompare.com/services/twitter",
       "services": 10,
-      "offerings": 13305,
-      "panelsSelling": 101,
+      "offerings": 13873,
+      "panelsSelling": 105,
       "cheapestPer1000": 0.00312,
       "lowestListedPer1000": 0.000805
     },
@@ -74,9 +74,9 @@
       "name": "Telegram",
       "url": "https://panelcompare.com/services/telegram",
       "services": 12,
-      "offerings": 47514,
-      "panelsSelling": 108,
-      "cheapestPer1000": 0.0035,
+      "offerings": 47829,
+      "panelsSelling": 112,
+      "cheapestPer1000": 0.0045,
       "lowestListedPer1000": 0.0002
     },
     {
@@ -84,8 +84,8 @@
       "name": "Spotify",
       "url": "https://panelcompare.com/services/spotify",
       "services": 8,
-      "offerings": 16012,
-      "panelsSelling": 71,
+      "offerings": 16083,
+      "panelsSelling": 74,
       "cheapestPer1000": 0.095,
       "lowestListedPer1000": 0.09
     },
@@ -94,9 +94,9 @@
       "name": "Twitch",
       "url": "https://panelcompare.com/services/twitch",
       "services": 6,
-      "offerings": 3447,
-      "panelsSelling": 85,
-      "cheapestPer1000": 0.0285,
+      "offerings": 3743,
+      "panelsSelling": 88,
+      "cheapestPer1000": 0.03,
       "lowestListedPer1000": 0.0081
     },
     {
@@ -104,8 +104,8 @@
       "name": "LinkedIn",
       "url": "https://panelcompare.com/services/linkedin",
       "services": 8,
-      "offerings": 2232,
-      "panelsSelling": 83,
+      "offerings": 2314,
+      "panelsSelling": 86,
       "cheapestPer1000": 0.2304,
       "lowestListedPer1000": 0.145
     },
@@ -114,8 +114,8 @@
       "name": "Threads",
       "url": "https://panelcompare.com/services/threads",
       "services": 5,
-      "offerings": 1080,
-      "panelsSelling": 65,
+      "offerings": 1135,
+      "panelsSelling": 69,
       "cheapestPer1000": 0.5,
       "lowestListedPer1000": 0.266
     },
@@ -124,8 +124,8 @@
       "name": "Snapchat",
       "url": "https://panelcompare.com/services/snapchat",
       "services": 3,
-      "offerings": 1326,
-      "panelsSelling": 64,
+      "offerings": 1340,
+      "panelsSelling": 66,
       "cheapestPer1000": 1.0752,
       "lowestListedPer1000": 1.0752
     },
@@ -134,8 +134,8 @@
       "name": "Pinterest",
       "url": "https://panelcompare.com/services/pinterest",
       "services": 6,
-      "offerings": 532,
-      "panelsSelling": 51,
+      "offerings": 574,
+      "panelsSelling": 54,
       "cheapestPer1000": 0.625,
       "lowestListedPer1000": 0.625
     },
@@ -144,8 +144,8 @@
       "name": "SoundCloud",
       "url": "https://panelcompare.com/services/soundcloud",
       "services": 6,
-      "offerings": 1019,
-      "panelsSelling": 54,
+      "offerings": 1092,
+      "panelsSelling": 57,
       "cheapestPer1000": 0.25,
       "lowestListedPer1000": 0.01
     },
@@ -154,18 +154,18 @@
       "name": "Discord",
       "url": "https://panelcompare.com/services/discord",
       "services": 4,
-      "offerings": 444,
-      "panelsSelling": 57,
+      "offerings": 477,
+      "panelsSelling": 60,
       "cheapestPer1000": 1.045,
-      "lowestListedPer1000": 0.887
+      "lowestListedPer1000": 0.8861
     },
     {
       "slug": "reddit",
       "name": "Reddit",
       "url": "https://panelcompare.com/services/reddit",
       "services": 6,
-      "offerings": 789,
-      "panelsSelling": 54,
+      "offerings": 840,
+      "panelsSelling": 57,
       "cheapestPer1000": 0.04,
       "lowestListedPer1000": 0.04
     },
@@ -174,8 +174,8 @@
       "name": "Kick",
       "url": "https://panelcompare.com/services/kick",
       "services": 4,
-      "offerings": 3013,
-      "panelsSelling": 74,
+      "offerings": 3165,
+      "panelsSelling": 77,
       "cheapestPer1000": 0.05,
       "lowestListedPer1000": 0.0043
     },
@@ -184,8 +184,8 @@
       "name": "Rumble",
       "url": "https://panelcompare.com/services/rumble",
       "services": 4,
-      "offerings": 600,
-      "panelsSelling": 33,
+      "offerings": 608,
+      "panelsSelling": 35,
       "cheapestPer1000": 0.5472,
       "lowestListedPer1000": 0.5472
     },
@@ -204,8 +204,8 @@
       "name": "Apple Music",
       "url": "https://panelcompare.com/services/apple-music",
       "services": 1,
-      "offerings": 87,
-      "panelsSelling": 30,
+      "offerings": 90,
+      "panelsSelling": 33,
       "cheapestPer1000": 1.75,
       "lowestListedPer1000": 0.53
     },
@@ -234,8 +234,8 @@
       "name": "Audiomack",
       "url": "https://panelcompare.com/services/audiomack",
       "services": 2,
-      "offerings": 645,
-      "panelsSelling": 41,
+      "offerings": 657,
+      "panelsSelling": 43,
       "cheapestPer1000": 0.2,
       "lowestListedPer1000": 0.02
     },
@@ -264,9 +264,9 @@
       "name": "VK (VKontakte)",
       "url": "https://panelcompare.com/services/vk",
       "services": 3,
-      "offerings": 771,
-      "panelsSelling": 47,
-      "cheapestPer1000": 0.012,
+      "offerings": 788,
+      "panelsSelling": 49,
+      "cheapestPer1000": 0.0128,
       "lowestListedPer1000": 0.001
     },
     {
@@ -274,8 +274,8 @@
       "name": "WhatsApp Channels",
       "url": "https://panelcompare.com/services/whatsapp",
       "services": 2,
-      "offerings": 2987,
-      "panelsSelling": 77,
+      "offerings": 3084,
+      "panelsSelling": 80,
       "cheapestPer1000": 0.2757,
       "lowestListedPer1000": 0.0184
     },
@@ -284,8 +284,8 @@
       "name": "Quora",
       "url": "https://panelcompare.com/services/quora",
       "services": 3,
-      "offerings": 327,
-      "panelsSelling": 44,
+      "offerings": 335,
+      "panelsSelling": 46,
       "cheapestPer1000": 0.168,
       "lowestListedPer1000": 0.168
     },
@@ -294,8 +294,8 @@
       "name": "Medium",
       "url": "https://panelcompare.com/services/medium",
       "services": 2,
-      "offerings": 97,
-      "panelsSelling": 25,
+      "offerings": 101,
+      "panelsSelling": 27,
       "cheapestPer1000": 3.125,
       "lowestListedPer1000": 3.125
     },
@@ -304,8 +304,8 @@
       "name": "GitHub",
       "url": "https://panelcompare.com/services/github",
       "services": 3,
-      "offerings": 152,
-      "panelsSelling": 28,
+      "offerings": 156,
+      "panelsSelling": 30,
       "cheapestPer1000": 4.5,
       "lowestListedPer1000": 4.5
     },
@@ -314,8 +314,8 @@
       "name": "LINE",
       "url": "https://panelcompare.com/services/line",
       "services": 2,
-      "offerings": 115,
-      "panelsSelling": 28,
+      "offerings": 117,
+      "panelsSelling": 30,
       "cheapestPer1000": 12.5,
       "lowestListedPer1000": 12.5
     },
@@ -324,9 +324,9 @@
       "name": "Likee",
       "url": "https://panelcompare.com/services/likee",
       "services": 3,
-      "offerings": 163,
-      "panelsSelling": 31,
-      "cheapestPer1000": 0.65,
+      "offerings": 165,
+      "panelsSelling": 33,
+      "cheapestPer1000": 0.75989,
       "lowestListedPer1000": 0.334
     },
     {
@@ -384,8 +384,8 @@
       "name": "Clubhouse",
       "url": "https://panelcompare.com/services/clubhouse",
       "services": 2,
-      "offerings": 246,
-      "panelsSelling": 26,
+      "offerings": 247,
+      "panelsSelling": 27,
       "cheapestPer1000": 1.6948,
       "lowestListedPer1000": 0.418
     },
@@ -424,8 +424,8 @@
       "name": "Business Reviews (Trustpilot / Google / TripAdvisor)",
       "url": "https://panelcompare.com/services/reviews",
       "services": 3,
-      "offerings": 577,
-      "panelsSelling": 36,
+      "offerings": 578,
+      "panelsSelling": 37,
       "cheapestPer1000": null,
       "lowestListedPer1000": 0.78
     },
@@ -434,8 +434,8 @@
       "name": "App Stores (Google Play / App Store)",
       "url": "https://panelcompare.com/services/app-stores",
       "services": 2,
-      "offerings": 133,
-      "panelsSelling": 26,
+      "offerings": 135,
+      "panelsSelling": 28,
       "cheapestPer1000": 31.9602,
       "lowestListedPer1000": 31.9602
     },
@@ -444,8 +444,8 @@
       "name": "Website Traffic",
       "url": "https://panelcompare.com/services/website-traffic",
       "services": 7,
-      "offerings": 18391,
-      "panelsSelling": 69,
+      "offerings": 18641,
+      "panelsSelling": 72,
       "cheapestPer1000": 0.075001,
       "lowestListedPer1000": 0.0108
     }
