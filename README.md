@@ -67,6 +67,11 @@ index them. Nothing in `docs/` is hand-written; the nightly run rewrites it.
 single-order packages and mis-filed rows that the panels themselves publish. The median and quartiles are robust to
 them; the min and max are not.
 
+## Related
+
+- [What fake followers, likes and views cost](https://panelcompare.com/research/fake-engagement-prices): a study of asking prices across these catalogues, with method, limits, CSV and JSON. Recomputed daily, one reading kept per month.
+- [For panel owners](https://panelcompare.com/for-panels): a free listing puts a panel's prices in this index. [How to get customers for an SMM panel](https://panelcompare.com/guides/how-to-get-customers-for-an-smm-panel) covers the other channels.
+
 ## Caveats
 
 - Prices are what panels list, not what an order delivers. Quality varies widely inside one service.
