@@ -7,9 +7,9 @@
     "attribution": "PanelCompare (https://panelcompare.com)",
     "docs": "https://panelcompare.com/api-docs",
     "methodology": "https://panelcompare.com/methodology",
-    "generatedAt": "2026-12-16T07:49:51.580Z",
+    "generatedAt": "2026-12-17T00:37:42.022Z",
     "day": "2026-12-16",
-    "computedAt": "2026-12-16T07:05:18.000Z",
+    "computedAt": "2026-12-16T22:05:46.000Z",
     "rowCount": 175
   },
   "data": [
@@ -22,16 +22,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0001,
-      "p25_price_per_1000": 1.8,
-      "median_price_per_1000": 3.7006,
-      "p75_price_per_1000": 8.109950000000001,
+      "p25_price_per_1000": 1.794,
+      "median_price_per_1000": 3.7131,
+      "p75_price_per_1000": 8.13,
       "max_price_per_1000": 100000,
-      "panels_sampled": 111,
+      "panels_sampled": 114,
       "url": "https://panelcompare.com/services/instagram/followers",
-      "quotable_min_price_per_1000": 0.3702,
-      "quotable_max_price_per_1000": 37,
+      "quotable_min_price_per_1000": 0.3719,
+      "quotable_max_price_per_1000": 37.125,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -42,16 +42,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.001,
-      "p25_price_per_1000": 0.275,
-      "median_price_per_1000": 0.528,
-      "p75_price_per_1000": 1.82,
+      "p25_price_per_1000": 0.28,
+      "median_price_per_1000": 0.525,
+      "p75_price_per_1000": 1.8009,
       "max_price_per_1000": 384000,
-      "panels_sampled": 114,
+      "panels_sampled": 118,
       "url": "https://panelcompare.com/services/instagram/likes",
       "quotable_min_price_per_1000": 0.0528,
-      "quotable_max_price_per_1000": 5.28,
+      "quotable_max_price_per_1000": 5.25,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -62,16 +62,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0001,
-      "p25_price_per_1000": 0.0028,
-      "median_price_per_1000": 0.01481,
-      "p75_price_per_1000": 0.143,
-      "max_price_per_1000": 669.899,
-      "panels_sampled": 111,
+      "p25_price_per_1000": 0.00273,
+      "median_price_per_1000": 0.013,
+      "p75_price_per_1000": 0.14,
+      "max_price_per_1000": 685.74,
+      "panels_sampled": 113,
       "url": "https://panelcompare.com/services/instagram/views",
-      "quotable_min_price_per_1000": 0.0015,
-      "quotable_max_price_per_1000": 0.147358,
+      "quotable_min_price_per_1000": 0.0013,
+      "quotable_max_price_per_1000": 0.13,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -82,16 +82,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0021,
-      "p25_price_per_1000": 0.181501,
-      "median_price_per_1000": 1.1868,
-      "p75_price_per_1000": 8.4142,
+      "p25_price_per_1000": 0.18364999999999998,
+      "median_price_per_1000": 1.2,
+      "p75_price_per_1000": 8.48,
       "max_price_per_1000": 483.63,
-      "panels_sampled": 88,
+      "panels_sampled": 92,
       "url": "https://panelcompare.com/services/instagram/story-views",
-      "quotable_min_price_per_1000": 0.11968,
-      "quotable_max_price_per_1000": 11.6736,
+      "quotable_min_price_per_1000": 0.12,
+      "quotable_max_price_per_1000": 12,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -102,16 +102,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.002,
-      "p25_price_per_1000": 0.39447325,
-      "median_price_per_1000": 15.763449999999999,
-      "p75_price_per_1000": 51.513,
+      "p25_price_per_1000": 0.1078845,
+      "median_price_per_1000": 10.0050100000025,
+      "p75_price_per_1000": 50.7565,
       "max_price_per_1000": 500,
-      "panels_sampled": 24,
+      "panels_sampled": 26,
       "url": "https://panelcompare.com/services/instagram/reels-views",
       "quotable_min_price_per_1000": 2.82,
-      "quotable_max_price_per_1000": 135.6982,
+      "quotable_max_price_per_1000": 96.72,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -122,16 +122,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0144,
-      "p25_price_per_1000": 3.3722,
-      "median_price_per_1000": 13.14675,
-      "p75_price_per_1000": 66.301725,
+      "p25_price_per_1000": 3.32238,
+      "median_price_per_1000": 13.17,
+      "p75_price_per_1000": 66.56,
       "max_price_per_1000": 6500,
-      "panels_sampled": 108,
+      "panels_sampled": 110,
       "url": "https://panelcompare.com/services/instagram/comments",
       "quotable_min_price_per_1000": 1.3173,
       "quotable_max_price_per_1000": 131.25,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -142,16 +142,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0022,
-      "p25_price_per_1000": 0.0625,
+      "p25_price_per_1000": 0.062,
       "median_price_per_1000": 0.13,
-      "p75_price_per_1000": 0.231069,
-      "max_price_per_1000": 536.94439026,
-      "panels_sampled": 86,
+      "p75_price_per_1000": 0.2376,
+      "max_price_per_1000": 536.59887294,
+      "panels_sampled": 88,
       "url": "https://panelcompare.com/services/instagram/saves",
       "quotable_min_price_per_1000": 0.0131441,
       "quotable_max_price_per_1000": 1.08,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -162,16 +162,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0004,
-      "p25_price_per_1000": 0.017325,
+      "p25_price_per_1000": 0.0163999,
       "median_price_per_1000": 0.11,
-      "p75_price_per_1000": 0.48,
+      "p75_price_per_1000": 0.47,
       "max_price_per_1000": 904.6653,
-      "panels_sampled": 85,
+      "panels_sampled": 89,
       "url": "https://panelcompare.com/services/instagram/shares",
       "quotable_min_price_per_1000": 0.011,
-      "quotable_max_price_per_1000": 1.09993,
+      "quotable_max_price_per_1000": 1.05013,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -181,17 +181,17 @@
       "unit": "viewers",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.0234,
-      "p25_price_per_1000": 4.145025,
-      "median_price_per_1000": 18.79,
-      "p75_price_per_1000": 50.639174999999994,
-      "max_price_per_1000": 2414.6341464,
-      "panels_sampled": 46,
+      "min_price_per_1000": 0.015,
+      "p25_price_per_1000": 3.079125,
+      "median_price_per_1000": 18.197499999999998,
+      "p75_price_per_1000": 50.679725000000005,
+      "max_price_per_1000": 2413.08035802,
+      "panels_sampled": 49,
       "url": "https://panelcompare.com/services/instagram/live-views",
-      "quotable_min_price_per_1000": 1.93,
-      "quotable_max_price_per_1000": 187.2,
+      "quotable_min_price_per_1000": 2,
+      "quotable_max_price_per_1000": 181.71,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -202,16 +202,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0016,
-      "p25_price_per_1000": 0.07,
-      "median_price_per_1000": 0.16735,
-      "p75_price_per_1000": 0.805,
+      "p25_price_per_1000": 0.06895000000000001,
+      "median_price_per_1000": 0.165,
+      "p75_price_per_1000": 0.76525,
       "max_price_per_1000": 1125,
-      "panels_sampled": 85,
+      "panels_sampled": 88,
       "url": "https://panelcompare.com/services/instagram/impressions",
       "quotable_min_price_per_1000": 0.017,
-      "quotable_max_price_per_1000": 1.6667,
+      "quotable_max_price_per_1000": 1.64,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -222,16 +222,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.055,
-      "p25_price_per_1000": 0.242,
-      "median_price_per_1000": 0.5504,
-      "p75_price_per_1000": 0.897674,
+      "p25_price_per_1000": 0.271,
+      "median_price_per_1000": 0.5589,
+      "p75_price_per_1000": 0.898312,
       "max_price_per_1000": 26,
-      "panels_sampled": 32,
+      "panels_sampled": 34,
       "url": "https://panelcompare.com/services/instagram/reach",
       "quotable_min_price_per_1000": 0.06,
       "quotable_max_price_per_1000": 3.6834,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -241,17 +241,17 @@
       "unit": "profile visits",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.0023326,
+      "min_price_per_1000": 0.0023359,
       "p25_price_per_1000": 0.07,
       "median_price_per_1000": 0.17,
-      "p75_price_per_1000": 0.703627,
+      "p75_price_per_1000": 0.71522425,
       "max_price_per_1000": 1850,
-      "panels_sampled": 70,
+      "panels_sampled": 72,
       "url": "https://panelcompare.com/services/instagram/profile-visits",
-      "quotable_min_price_per_1000": 0.0172441,
+      "quotable_min_price_per_1000": 0.0173647,
       "quotable_max_price_per_1000": 1.6667,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -263,15 +263,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.1,
       "p25_price_per_1000": 3.125,
-      "median_price_per_1000": 5.31575,
-      "p75_price_per_1000": 12.443,
-      "max_price_per_1000": 5253.49,
-      "panels_sampled": 31,
+      "median_price_per_1000": 5.05523,
+      "p75_price_per_1000": 12.5,
+      "max_price_per_1000": 5232.73,
+      "panels_sampled": 32,
       "url": "https://panelcompare.com/services/instagram/mentions",
       "quotable_min_price_per_1000": 0.7182,
-      "quotable_max_price_per_1000": 51.6324,
+      "quotable_max_price_per_1000": 44.8,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "instagram",
@@ -283,15 +283,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.13308,
       "p25_price_per_1000": 0.566,
-      "median_price_per_1000": 0.7581,
+      "median_price_per_1000": 0.7719,
       "p75_price_per_1000": 1.25,
-      "max_price_per_1000": 67.9208,
-      "panels_sampled": 54,
+      "max_price_per_1000": 67.6055,
+      "panels_sampled": 56,
       "url": "https://panelcompare.com/services/instagram/channel-members",
       "quotable_min_price_per_1000": 0.13308,
-      "quotable_max_price_per_1000": 7.23,
+      "quotable_max_price_per_1000": 7.24,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -302,16 +302,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.13,
-      "p25_price_per_1000": 1.71574,
-      "median_price_per_1000": 2.59,
-      "p75_price_per_1000": 4.6,
+      "p25_price_per_1000": 1.73,
+      "median_price_per_1000": 2.6,
+      "p75_price_per_1000": 4.64256,
       "max_price_per_1000": 1220,
-      "panels_sampled": 111,
+      "panels_sampled": 113,
       "url": "https://panelcompare.com/services/tiktok/followers",
       "quotable_min_price_per_1000": 0.26,
       "quotable_max_price_per_1000": 25.9,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -321,17 +321,17 @@
       "unit": "likes",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.012,
-      "p25_price_per_1000": 0.3956,
-      "median_price_per_1000": 0.65,
-      "p75_price_per_1000": 1.09,
+      "min_price_per_1000": 0.002,
+      "p25_price_per_1000": 0.41200000000000003,
+      "median_price_per_1000": 0.66757,
+      "p75_price_per_1000": 1.1,
       "max_price_per_1000": 9500,
-      "panels_sampled": 111,
+      "panels_sampled": 113,
       "url": "https://panelcompare.com/services/tiktok/likes",
-      "quotable_min_price_per_1000": 0.065,
-      "quotable_max_price_per_1000": 6.5,
+      "quotable_min_price_per_1000": 0.0669,
+      "quotable_max_price_per_1000": 6.67,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -342,16 +342,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.001,
-      "p25_price_per_1000": 0.044975,
+      "p25_price_per_1000": 0.045,
       "median_price_per_1000": 0.07956,
       "p75_price_per_1000": 0.273,
       "max_price_per_1000": 1000,
-      "panels_sampled": 110,
+      "panels_sampled": 112,
       "url": "https://panelcompare.com/services/tiktok/views",
       "quotable_min_price_per_1000": 0.008,
       "quotable_max_price_per_1000": 0.7875,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -363,15 +363,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.0006,
       "p25_price_per_1000": 0.085,
-      "median_price_per_1000": 0.15,
-      "p75_price_per_1000": 0.48,
+      "median_price_per_1000": 0.1481,
+      "p75_price_per_1000": 0.44875950000000003,
       "max_price_per_1000": 1000,
       "panels_sampled": 95,
       "url": "https://panelcompare.com/services/tiktok/shares",
       "quotable_min_price_per_1000": 0.0156,
-      "quotable_max_price_per_1000": 1.5,
+      "quotable_max_price_per_1000": 1.44,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -384,14 +384,14 @@
       "min_price_per_1000": 0.001,
       "p25_price_per_1000": 1,
       "median_price_per_1000": 4.1,
-      "p75_price_per_1000": 13.0275,
+      "p75_price_per_1000": 13.1425,
       "max_price_per_1000": 1500,
-      "panels_sampled": 100,
+      "panels_sampled": 105,
       "url": "https://panelcompare.com/services/tiktok/comments",
       "quotable_min_price_per_1000": 0.41,
       "quotable_max_price_per_1000": 40.77,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -402,16 +402,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0001,
-      "p25_price_per_1000": 3.12,
-      "median_price_per_1000": 9.33,
-      "p75_price_per_1000": 26.1975,
+      "p25_price_per_1000": 3.1,
+      "median_price_per_1000": 9.34,
+      "p75_price_per_1000": 26.3,
       "max_price_per_1000": 7200,
-      "panels_sampled": 88,
+      "panels_sampled": 89,
       "url": "https://panelcompare.com/services/tiktok/live-views",
       "quotable_min_price_per_1000": 0.94501,
       "quotable_max_price_per_1000": 92.4,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -423,15 +423,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.0082,
       "p25_price_per_1000": 0.01742,
-      "median_price_per_1000": 0.055,
-      "p75_price_per_1000": 0.6925,
+      "median_price_per_1000": 0.05,
+      "p75_price_per_1000": 0.8474455000000001,
       "max_price_per_1000": 172.5355,
       "panels_sampled": 41,
       "url": "https://panelcompare.com/services/tiktok/live-likes",
       "quotable_min_price_per_1000": 0.0082,
-      "quotable_max_price_per_1000": 0.542042,
+      "quotable_max_price_per_1000": 0.4,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -442,16 +442,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0001,
-      "p25_price_per_1000": 0.017,
+      "p25_price_per_1000": 0.01764945,
       "median_price_per_1000": 0.07,
-      "p75_price_per_1000": 0.1348,
-      "max_price_per_1000": 332.92682928,
-      "panels_sampled": 85,
+      "p75_price_per_1000": 0.13765300000000003,
+      "max_price_per_1000": 332.71259484,
+      "panels_sampled": 86,
       "url": "https://panelcompare.com/services/tiktok/saves",
       "quotable_min_price_per_1000": 0.0072,
       "quotable_max_price_per_1000": 0.64,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tiktok",
@@ -465,13 +465,13 @@
       "p25_price_per_1000": 1.21,
       "median_price_per_1000": 6.58,
       "p75_price_per_1000": 61.6595,
-      "max_price_per_1000": 362.92682928,
+      "max_price_per_1000": 362.6932902,
       "panels_sampled": 16,
       "url": "https://panelcompare.com/services/tiktok/favorites",
       "quotable_min_price_per_1000": 0.8,
       "quotable_max_price_per_1000": 64.73,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -483,15 +483,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.0001,
       "p25_price_per_1000": 8,
-      "median_price_per_1000": 25.555500000000002,
-      "p75_price_per_1000": 41.42552,
+      "median_price_per_1000": 25.4592,
+      "p75_price_per_1000": 40.995000000000005,
       "max_price_per_1000": 21646.1908,
-      "panels_sampled": 103,
+      "panels_sampled": 106,
       "url": "https://panelcompare.com/services/youtube/subscribers",
       "quotable_min_price_per_1000": 2.56,
       "quotable_max_price_per_1000": 228,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -502,16 +502,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0516,
-      "p25_price_per_1000": 1.04,
-      "median_price_per_1000": 2.59584,
-      "p75_price_per_1000": 4.6592,
+      "p25_price_per_1000": 1.03,
+      "median_price_per_1000": 2.5349649999999997,
+      "p75_price_per_1000": 4.67,
       "max_price_per_1000": 15675,
-      "panels_sampled": 103,
+      "panels_sampled": 106,
       "url": "https://panelcompare.com/services/youtube/views",
-      "quotable_min_price_per_1000": 0.26,
-      "quotable_max_price_per_1000": 25.74,
+      "quotable_min_price_per_1000": 0.254,
+      "quotable_max_price_per_1000": 25.2,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -521,17 +521,17 @@
       "unit": "likes",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.05239,
-      "p25_price_per_1000": 0.936,
-      "median_price_per_1000": 1.34841,
-      "p75_price_per_1000": 2.6496,
+      "min_price_per_1000": 0.0524,
+      "p25_price_per_1000": 0.918,
+      "median_price_per_1000": 1.3309,
+      "p75_price_per_1000": 2.583495,
       "max_price_per_1000": 14250,
-      "panels_sampled": 103,
+      "panels_sampled": 107,
       "url": "https://panelcompare.com/services/youtube/likes",
       "quotable_min_price_per_1000": 0.14,
-      "quotable_max_price_per_1000": 13.44,
+      "quotable_max_price_per_1000": 13.2601,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -542,16 +542,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.3266,
-      "p25_price_per_1000": 17.238,
-      "median_price_per_1000": 25.87,
-      "p75_price_per_1000": 38.8888,
-      "max_price_per_1000": 1089.1062,
-      "panels_sampled": 80,
+      "p25_price_per_1000": 17.4347,
+      "median_price_per_1000": 26.2395,
+      "p75_price_per_1000": 38.5623,
+      "max_price_per_1000": 896,
+      "panels_sampled": 83,
       "url": "https://panelcompare.com/services/youtube/watch-hours",
       "quotable_min_price_per_1000": 2.6409,
-      "quotable_max_price_per_1000": 219.82,
+      "quotable_max_price_per_1000": 241.8,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -564,14 +564,14 @@
       "min_price_per_1000": 0.142,
       "p25_price_per_1000": 1.25,
       "median_price_per_1000": 1.61,
-      "p75_price_per_1000": 2.10136,
+      "p75_price_per_1000": 2.10486,
       "max_price_per_1000": 145.173,
-      "panels_sampled": 64,
+      "panels_sampled": 65,
       "url": "https://panelcompare.com/services/youtube/shares",
       "quotable_min_price_per_1000": 0.165,
       "quotable_max_price_per_1000": 15,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -582,16 +582,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.041,
-      "p25_price_per_1000": 1.8913,
+      "p25_price_per_1000": 1.85,
       "median_price_per_1000": 5,
-      "p75_price_per_1000": 34.5,
+      "p75_price_per_1000": 33.525000000000006,
       "max_price_per_1000": 11625,
-      "panels_sampled": 104,
+      "panels_sampled": 107,
       "url": "https://panelcompare.com/services/youtube/comments",
       "quotable_min_price_per_1000": 0.5,
       "quotable_max_price_per_1000": 50,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -606,12 +606,12 @@
       "median_price_per_1000": 2.1287,
       "p75_price_per_1000": 3.3819,
       "max_price_per_1000": 13.9104,
-      "panels_sampled": 31,
+      "panels_sampled": 32,
       "url": "https://panelcompare.com/services/youtube/premiere-views",
       "quotable_min_price_per_1000": 0.26,
       "quotable_max_price_per_1000": 13.9104,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -622,16 +622,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.033,
-      "p25_price_per_1000": 0.7526917500000001,
-      "median_price_per_1000": 2.498,
-      "p75_price_per_1000": 8.1872325,
+      "p25_price_per_1000": 0.7588465,
+      "median_price_per_1000": 2.5,
+      "p75_price_per_1000": 8.111550000000001,
       "max_price_per_1000": 196212.25,
-      "panels_sampled": 87,
+      "panels_sampled": 91,
       "url": "https://panelcompare.com/services/youtube/live-stream-views",
       "quotable_min_price_per_1000": 0.25,
-      "quotable_max_price_per_1000": 24.96,
+      "quotable_max_price_per_1000": 25,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -642,16 +642,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.12,
-      "p25_price_per_1000": 1,
-      "median_price_per_1000": 2.37555,
-      "p75_price_per_1000": 6.25,
-      "max_price_per_1000": 128,
-      "panels_sampled": 31,
+      "p25_price_per_1000": 1.0409950000000001,
+      "median_price_per_1000": 2.2,
+      "p75_price_per_1000": 5.66505,
+      "max_price_per_1000": 110.0736,
+      "panels_sampled": 32,
       "url": "https://panelcompare.com/services/youtube/dislikes",
       "quotable_min_price_per_1000": 0.25,
-      "quotable_max_price_per_1000": 23.75,
+      "quotable_max_price_per_1000": 21.85,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -668,10 +668,10 @@
       "max_price_per_1000": 153.6,
       "panels_sampled": 6,
       "url": "https://panelcompare.com/services/youtube/playlist-views",
-      "quotable_min_price_per_1000": 19.9583,
+      "quotable_min_price_per_1000": 19.6549,
       "quotable_max_price_per_1000": 153.6,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -682,16 +682,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.1654,
-      "p25_price_per_1000": 1.142272,
-      "median_price_per_1000": 2.71,
-      "p75_price_per_1000": 3.37,
+      "p25_price_per_1000": 1.144676,
+      "median_price_per_1000": 2.56,
+      "p75_price_per_1000": 3.34907,
       "max_price_per_1000": 313.088,
-      "panels_sampled": 71,
+      "panels_sampled": 76,
       "url": "https://panelcompare.com/services/youtube/shorts-views",
-      "quotable_min_price_per_1000": 0.27725,
+      "quotable_min_price_per_1000": 0.275609,
       "quotable_max_price_per_1000": 16.8,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "youtube",
@@ -702,16 +702,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.4,
-      "p25_price_per_1000": 1.1,
+      "p25_price_per_1000": 1.0991675,
       "median_price_per_1000": 2.0736,
       "p75_price_per_1000": 4.68,
-      "max_price_per_1000": 34.8242434,
-      "panels_sampled": 36,
+      "max_price_per_1000": 34.7843124,
+      "panels_sampled": 37,
       "url": "https://panelcompare.com/services/youtube/shorts-likes",
       "quotable_min_price_per_1000": 0.4,
       "quotable_max_price_per_1000": 19.8,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -721,17 +721,17 @@
       "unit": "likes",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.153,
-      "p25_price_per_1000": 0.817224,
-      "median_price_per_1000": 2.2847,
-      "p75_price_per_1000": 12.48,
+      "min_price_per_1000": 0.162552,
+      "p25_price_per_1000": 0.8193355,
+      "median_price_per_1000": 2.125,
+      "p75_price_per_1000": 12.087499999999999,
       "max_price_per_1000": 14250,
-      "panels_sampled": 78,
+      "panels_sampled": 81,
       "url": "https://panelcompare.com/services/facebook/page-likes",
-      "quotable_min_price_per_1000": 0.2342,
-      "quotable_max_price_per_1000": 22.7027,
+      "quotable_min_price_per_1000": 0.2276,
+      "quotable_max_price_per_1000": 21.11,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -741,17 +741,17 @@
       "unit": "page followers",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.0622,
-      "p25_price_per_1000": 0.2333,
-      "median_price_per_1000": 0.4,
-      "p75_price_per_1000": 1.03139,
+      "min_price_per_1000": 0.065,
+      "p25_price_per_1000": 0.2387,
+      "median_price_per_1000": 0.39,
+      "p75_price_per_1000": 1,
       "max_price_per_1000": 130000,
-      "panels_sampled": 104,
+      "panels_sampled": 106,
       "url": "https://panelcompare.com/services/facebook/page-followers",
-      "quotable_min_price_per_1000": 0.0622,
-      "quotable_max_price_per_1000": 4,
+      "quotable_min_price_per_1000": 0.065,
+      "quotable_max_price_per_1000": 3.9,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -762,16 +762,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.04,
-      "p25_price_per_1000": 0.46542500000000003,
-      "median_price_per_1000": 2.1925,
-      "p75_price_per_1000": 9.45,
+      "p25_price_per_1000": 0.46485,
+      "median_price_per_1000": 2.1504,
+      "p75_price_per_1000": 9.405,
       "max_price_per_1000": 9500,
-      "panels_sampled": 96,
+      "panels_sampled": 99,
       "url": "https://panelcompare.com/services/facebook/post-likes",
-      "quotable_min_price_per_1000": 0.219648,
-      "quotable_max_price_per_1000": 21.84,
+      "quotable_min_price_per_1000": 0.2153,
+      "quotable_max_price_per_1000": 20.7164,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -782,16 +782,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.008,
-      "p25_price_per_1000": 0.21,
-      "median_price_per_1000": 0.48,
-      "p75_price_per_1000": 3.328256,
+      "p25_price_per_1000": 0.20917,
+      "median_price_per_1000": 0.4548,
+      "p75_price_per_1000": 3.191,
       "max_price_per_1000": 21110.9,
-      "panels_sampled": 94,
+      "panels_sampled": 96,
       "url": "https://panelcompare.com/services/facebook/reactions",
-      "quotable_min_price_per_1000": 0.06,
-      "quotable_max_price_per_1000": 4.8,
+      "quotable_min_price_per_1000": 0.0609,
+      "quotable_max_price_per_1000": 4.5411,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -802,16 +802,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.005,
-      "p25_price_per_1000": 0.06805,
-      "median_price_per_1000": 0.20705,
-      "p75_price_per_1000": 0.7245,
+      "p25_price_per_1000": 0.07,
+      "median_price_per_1000": 0.216407,
+      "p75_price_per_1000": 0.7375,
       "max_price_per_1000": 2052,
-      "panels_sampled": 95,
+      "panels_sampled": 99,
       "url": "https://panelcompare.com/services/facebook/video-views",
-      "quotable_min_price_per_1000": 0.0208,
-      "quotable_max_price_per_1000": 2.05,
+      "quotable_min_price_per_1000": 0.0218,
+      "quotable_max_price_per_1000": 2.1563,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -821,17 +821,17 @@
       "unit": "members",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.1075,
-      "p25_price_per_1000": 0.40469,
-      "median_price_per_1000": 0.7296,
-      "p75_price_per_1000": 2.3375,
+      "min_price_per_1000": 0.1169,
+      "p25_price_per_1000": 0.3994375,
+      "median_price_per_1000": 0.7092354999999999,
+      "p75_price_per_1000": 2.1975000000000002,
       "max_price_per_1000": 1000,
-      "panels_sampled": 85,
+      "panels_sampled": 87,
       "url": "https://panelcompare.com/services/facebook/group-members",
-      "quotable_min_price_per_1000": 0.1075,
-      "quotable_max_price_per_1000": 7.296,
+      "quotable_min_price_per_1000": 0.1169,
+      "quotable_max_price_per_1000": 6.882,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -841,17 +841,17 @@
       "unit": "viewers",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.035,
-      "p25_price_per_1000": 2.73,
+      "min_price_per_1000": 0.027,
+      "p25_price_per_1000": 2.7,
       "median_price_per_1000": 6.68,
-      "p75_price_per_1000": 13.787025,
+      "p75_price_per_1000": 14,
       "max_price_per_1000": 13200,
-      "panels_sampled": 79,
+      "panels_sampled": 83,
       "url": "https://panelcompare.com/services/facebook/live-views",
       "quotable_min_price_per_1000": 0.67,
       "quotable_max_price_per_1000": 66.24,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -862,16 +862,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 1.1,
-      "p25_price_per_1000": 2.5153,
+      "p25_price_per_1000": 2.4,
       "median_price_per_1000": 7.7517,
-      "p75_price_per_1000": 13.9078,
+      "p75_price_per_1000": 14,
       "max_price_per_1000": 329.6475,
-      "panels_sampled": 37,
+      "panels_sampled": 38,
       "url": "https://panelcompare.com/services/facebook/event-interested",
       "quotable_min_price_per_1000": 1.1,
       "quotable_max_price_per_1000": 69.12,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -882,16 +882,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0354,
-      "p25_price_per_1000": 0.63,
+      "p25_price_per_1000": 0.626325,
       "median_price_per_1000": 1.62,
-      "p75_price_per_1000": 10.08,
+      "p75_price_per_1000": 9.975,
       "max_price_per_1000": 307.2,
-      "panels_sampled": 82,
+      "panels_sampled": 85,
       "url": "https://panelcompare.com/services/facebook/shares",
       "quotable_min_price_per_1000": 0.162,
       "quotable_max_price_per_1000": 16.1525,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "facebook",
@@ -902,16 +902,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.088,
-      "p25_price_per_1000": 2.84665,
-      "median_price_per_1000": 14.86,
-      "p75_price_per_1000": 48.1479,
+      "p25_price_per_1000": 3.02875,
+      "median_price_per_1000": 14.6421,
+      "p75_price_per_1000": 47.852125,
       "max_price_per_1000": 1139.7522,
-      "panels_sampled": 91,
+      "panels_sampled": 94,
       "url": "https://panelcompare.com/services/facebook/comments",
-      "quotable_min_price_per_1000": 1.495,
+      "quotable_min_price_per_1000": 1.469,
       "quotable_max_price_per_1000": 146.4,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -922,16 +922,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.005,
-      "p25_price_per_1000": 2.8159,
-      "median_price_per_1000": 12,
-      "p75_price_per_1000": 27.8944,
+      "p25_price_per_1000": 2.88,
+      "median_price_per_1000": 11.98,
+      "p75_price_per_1000": 27,
       "max_price_per_1000": 7000,
-      "panels_sampled": 97,
+      "panels_sampled": 99,
       "url": "https://panelcompare.com/services/twitter/followers",
       "quotable_min_price_per_1000": 1.2,
-      "quotable_max_price_per_1000": 120,
+      "quotable_max_price_per_1000": 118.6731,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -942,16 +942,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.03,
-      "p25_price_per_1000": 2.172,
-      "median_price_per_1000": 4.46,
-      "p75_price_per_1000": 13.55,
-      "max_price_per_1000": 5066.9158,
-      "panels_sampled": 94,
+      "p25_price_per_1000": 2.184,
+      "median_price_per_1000": 4.37698,
+      "p75_price_per_1000": 13.2,
+      "max_price_per_1000": 5061.5533,
+      "panels_sampled": 98,
       "url": "https://panelcompare.com/services/twitter/likes",
-      "quotable_min_price_per_1000": 0.449152,
-      "quotable_max_price_per_1000": 44.2,
+      "quotable_min_price_per_1000": 0.44,
+      "quotable_max_price_per_1000": 43.75,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -962,16 +962,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0305,
-      "p25_price_per_1000": 2.735,
-      "median_price_per_1000": 10.1733,
-      "p75_price_per_1000": 52.7,
-      "max_price_per_1000": 5207.4,
-      "panels_sampled": 93,
+      "p25_price_per_1000": 2.775,
+      "median_price_per_1000": 10.4,
+      "p75_price_per_1000": 53.8188,
+      "max_price_per_1000": 5202.45,
+      "panels_sampled": 96,
       "url": "https://panelcompare.com/services/twitter/retweets",
-      "quotable_min_price_per_1000": 1.02236,
-      "quotable_max_price_per_1000": 100,
+      "quotable_min_price_per_1000": 1.045,
+      "quotable_max_price_per_1000": 103.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -982,16 +982,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.000805,
-      "p25_price_per_1000": 0.011003750000000749,
-      "median_price_per_1000": 0.0312,
+      "p25_price_per_1000": 0.011,
+      "median_price_per_1000": 0.03072,
       "p75_price_per_1000": 0.1495,
       "max_price_per_1000": 11095.4189,
-      "panels_sampled": 99,
+      "panels_sampled": 101,
       "url": "https://panelcompare.com/services/twitter/views",
       "quotable_min_price_per_1000": 0.00312,
-      "quotable_max_price_per_1000": 0.307511,
+      "quotable_max_price_per_1000": 0.3072,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -1002,16 +1002,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0057,
-      "p25_price_per_1000": 6.508765,
-      "median_price_per_1000": 44.8267,
-      "p75_price_per_1000": 64.525,
-      "max_price_per_1000": 9354.3022,
-      "panels_sampled": 77,
+      "p25_price_per_1000": 5.6,
+      "median_price_per_1000": 43.875,
+      "p75_price_per_1000": 64.125,
+      "max_price_per_1000": 9344.4027,
+      "panels_sampled": 81,
       "url": "https://panelcompare.com/services/twitter/comments",
-      "quotable_min_price_per_1000": 4.5,
+      "quotable_min_price_per_1000": 4.4433,
       "quotable_max_price_per_1000": 437.58,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -1022,16 +1022,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.01,
-      "p25_price_per_1000": 19.8666,
+      "p25_price_per_1000": 29.84,
       "median_price_per_1000": 49.1625,
-      "p75_price_per_1000": 50,
+      "p75_price_per_1000": 53.4029,
       "max_price_per_1000": 109.44,
       "panels_sampled": 32,
       "url": "https://panelcompare.com/services/twitter/bookmarks",
       "quotable_min_price_per_1000": 5.0575,
       "quotable_max_price_per_1000": 109.44,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -1042,16 +1042,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.095,
-      "p25_price_per_1000": 2.375,
+      "p25_price_per_1000": 2.525,
       "median_price_per_1000": 3,
-      "p75_price_per_1000": 4.96834,
+      "p75_price_per_1000": 4.97678,
       "max_price_per_1000": 78.66,
       "panels_sampled": 44,
       "url": "https://panelcompare.com/services/twitter/poll-votes",
       "quotable_min_price_per_1000": 0.3,
-      "quotable_max_price_per_1000": 28.9787,
+      "quotable_max_price_per_1000": 29.0593,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -1062,16 +1062,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0742,
-      "p25_price_per_1000": 0.43979999999999997,
-      "median_price_per_1000": 1.24,
-      "p75_price_per_1000": 4.94955,
+      "p25_price_per_1000": 0.4512,
+      "median_price_per_1000": 1.2595,
+      "p75_price_per_1000": 5.019275,
       "max_price_per_1000": 2877.42,
       "panels_sampled": 50,
       "url": "https://panelcompare.com/services/twitter/space-listeners",
-      "quotable_min_price_per_1000": 0.1249,
-      "quotable_max_price_per_1000": 11.52,
+      "quotable_min_price_per_1000": 0.1276,
+      "quotable_max_price_per_1000": 12.4615,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -1083,15 +1083,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.0011,
       "p25_price_per_1000": 0.0171,
-      "median_price_per_1000": 0.0501,
+      "median_price_per_1000": 0.05774946,
       "p75_price_per_1000": 0.3159,
-      "max_price_per_1000": 262.5008,
-      "panels_sampled": 63,
+      "max_price_per_1000": 115.92,
+      "panels_sampled": 65,
       "url": "https://panelcompare.com/services/twitter/profile-clicks",
-      "quotable_min_price_per_1000": 0.00576,
-      "quotable_max_price_per_1000": 0.5,
+      "quotable_min_price_per_1000": 0.0058,
+      "quotable_max_price_per_1000": 0.57,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitter",
@@ -1102,7 +1102,7 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 2.4,
-      "p25_price_per_1000": 5.8237950000000005,
+      "p25_price_per_1000": 5.8312124999999995,
       "median_price_per_1000": 30.5058,
       "p75_price_per_1000": 59.697925,
       "max_price_per_1000": 124,
@@ -1111,7 +1111,7 @@
       "quotable_min_price_per_1000": 3.6,
       "quotable_max_price_per_1000": 124,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1122,16 +1122,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.003,
-      "p25_price_per_1000": 0.5513,
-      "median_price_per_1000": 1.31,
-      "p75_price_per_1000": 6.5,
+      "p25_price_per_1000": 0.526245,
+      "median_price_per_1000": 1.2028625,
+      "p75_price_per_1000": 5.19,
       "max_price_per_1000": 116620,
-      "panels_sampled": 108,
+      "panels_sampled": 110,
       "url": "https://panelcompare.com/services/telegram/channel-members",
-      "quotable_min_price_per_1000": 0.132,
-      "quotable_max_price_per_1000": 13.0963,
+      "quotable_min_price_per_1000": 0.121,
+      "quotable_max_price_per_1000": 12,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1142,16 +1142,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.014,
-      "p25_price_per_1000": 0.56175,
-      "median_price_per_1000": 0.75,
-      "p75_price_per_1000": 1.375,
-      "max_price_per_1000": 234.862,
+      "p25_price_per_1000": 0.579425,
+      "median_price_per_1000": 0.7344,
+      "p75_price_per_1000": 1.310625,
+      "max_price_per_1000": 235.265,
       "panels_sampled": 62,
       "url": "https://panelcompare.com/services/telegram/group-members",
       "quotable_min_price_per_1000": 0.0768,
-      "quotable_max_price_per_1000": 7.2,
+      "quotable_max_price_per_1000": 7.20283,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1162,16 +1162,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.01,
-      "p25_price_per_1000": 4.332990000000001,
-      "median_price_per_1000": 8.175,
-      "p75_price_per_1000": 16,
-      "max_price_per_1000": 156000,
-      "panels_sampled": 101,
+      "p25_price_per_1000": 4.29405,
+      "median_price_per_1000": 8,
+      "p75_price_per_1000": 15.939,
+      "max_price_per_1000": 122200,
+      "panels_sampled": 103,
       "url": "https://panelcompare.com/services/telegram/premium-members",
-      "quotable_min_price_per_1000": 0.822751,
-      "quotable_max_price_per_1000": 81.7,
+      "quotable_min_price_per_1000": 0.8123,
+      "quotable_max_price_per_1000": 79.7706,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1183,15 +1183,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.0008,
       "p25_price_per_1000": 0.06,
-      "median_price_per_1000": 0.17,
-      "p75_price_per_1000": 0.75,
-      "max_price_per_1000": 3947.6872,
-      "panels_sampled": 100,
+      "median_price_per_1000": 0.1668,
+      "p75_price_per_1000": 0.736,
+      "max_price_per_1000": 3947.6871,
+      "panels_sampled": 102,
       "url": "https://panelcompare.com/services/telegram/post-views",
-      "quotable_min_price_per_1000": 0.017,
-      "quotable_max_price_per_1000": 1.7,
+      "quotable_min_price_per_1000": 0.0167,
+      "quotable_max_price_per_1000": 1.666,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1202,16 +1202,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0002,
-      "p25_price_per_1000": 0.0126,
-      "median_price_per_1000": 0.03,
+      "p25_price_per_1000": 0.012,
+      "median_price_per_1000": 0.027,
       "p75_price_per_1000": 0.1,
       "max_price_per_1000": 1296,
-      "panels_sampled": 95,
+      "panels_sampled": 98,
       "url": "https://panelcompare.com/services/telegram/reactions-positive",
       "quotable_min_price_per_1000": 0.0045,
-      "quotable_max_price_per_1000": 0.3,
+      "quotable_max_price_per_1000": 0.27,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1222,16 +1222,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0002,
-      "p25_price_per_1000": 0.01718,
-      "median_price_per_1000": 0.076,
-      "p75_price_per_1000": 0.3,
+      "p25_price_per_1000": 0.017,
+      "median_price_per_1000": 0.065,
+      "p75_price_per_1000": 0.27,
       "max_price_per_1000": 331.2,
-      "panels_sampled": 71,
+      "panels_sampled": 75,
       "url": "https://panelcompare.com/services/telegram/reactions-negative",
-      "quotable_min_price_per_1000": 0.008,
-      "quotable_max_price_per_1000": 0.75,
+      "quotable_min_price_per_1000": 0.0068,
+      "quotable_max_price_per_1000": 0.6218,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1242,16 +1242,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.00176902,
-      "p25_price_per_1000": 0.0876674,
-      "median_price_per_1000": 0.17,
-      "p75_price_per_1000": 0.684,
-      "max_price_per_1000": 9480.86,
-      "panels_sampled": 79,
+      "p25_price_per_1000": 0.087788,
+      "median_price_per_1000": 0.175576,
+      "p75_price_per_1000": 0.69,
+      "max_price_per_1000": 9134.44,
+      "panels_sampled": 81,
       "url": "https://panelcompare.com/services/telegram/story-views",
       "quotable_min_price_per_1000": 0.0176,
       "quotable_max_price_per_1000": 1.69,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1262,16 +1262,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0893,
-      "p25_price_per_1000": 0.2398,
-      "median_price_per_1000": 0.361402,
-      "p75_price_per_1000": 0.5712,
+      "p25_price_per_1000": 0.23,
+      "median_price_per_1000": 0.359847,
+      "p75_price_per_1000": 0.5431225,
       "max_price_per_1000": 141.44,
-      "panels_sampled": 43,
+      "panels_sampled": 45,
       "url": "https://panelcompare.com/services/telegram/votes",
       "quotable_min_price_per_1000": 0.0893,
-      "quotable_max_price_per_1000": 1.5609366,
+      "quotable_max_price_per_1000": 1.5599322,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1284,14 +1284,14 @@
       "min_price_per_1000": 0.005,
       "p25_price_per_1000": 2.4129,
       "median_price_per_1000": 3.697384,
-      "p75_price_per_1000": 8.756,
+      "p75_price_per_1000": 8.77035,
       "max_price_per_1000": 1275,
-      "panels_sampled": 62,
+      "panels_sampled": 63,
       "url": "https://panelcompare.com/services/telegram/comments",
       "quotable_min_price_per_1000": 0.483,
-      "quotable_max_price_per_1000": 36.6659,
+      "quotable_max_price_per_1000": 35.2788,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1304,14 +1304,14 @@
       "min_price_per_1000": 0.0071,
       "p25_price_per_1000": 0.0644,
       "median_price_per_1000": 0.23,
-      "p75_price_per_1000": 0.704595,
-      "max_price_per_1000": 41.1884,
-      "panels_sampled": 61,
+      "p75_price_per_1000": 0.7008,
+      "max_price_per_1000": 41.0675,
+      "panels_sampled": 63,
       "url": "https://panelcompare.com/services/telegram/shares-forwards",
       "quotable_min_price_per_1000": 0.023394,
       "quotable_max_price_per_1000": 2.2885,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1321,17 +1321,17 @@
       "unit": "bot starts",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 0.02496,
-      "p25_price_per_1000": 0.52992,
-      "median_price_per_1000": 2.479,
-      "p75_price_per_1000": 6.3,
+      "min_price_per_1000": 0.0417,
+      "p25_price_per_1000": 0.52,
+      "median_price_per_1000": 2.42,
+      "p75_price_per_1000": 6.2857,
       "max_price_per_1000": 276.45,
-      "panels_sampled": 81,
+      "panels_sampled": 83,
       "url": "https://panelcompare.com/services/telegram/bot-starts",
-      "quotable_min_price_per_1000": 0.25,
-      "quotable_max_price_per_1000": 24.31,
+      "quotable_min_price_per_1000": 0.24203,
+      "quotable_max_price_per_1000": 24.1152,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "telegram",
@@ -1342,16 +1342,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.01,
-      "p25_price_per_1000": 18.14,
-      "median_price_per_1000": 26.6,
-      "p75_price_per_1000": 991.405,
-      "max_price_per_1000": 178109.6937,
-      "panels_sampled": 36,
+      "p25_price_per_1000": 16.71,
+      "median_price_per_1000": 24.78,
+      "p75_price_per_1000": 780.5,
+      "max_price_per_1000": 177921.1905,
+      "panels_sampled": 39,
       "url": "https://panelcompare.com/services/telegram/premium-stars",
       "quotable_min_price_per_1000": 14,
-      "quotable_max_price_per_1000": 107.3412,
+      "quotable_max_price_per_1000": 107.2258,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1364,14 +1364,14 @@
       "min_price_per_1000": 0.09,
       "p25_price_per_1000": 0.6,
       "median_price_per_1000": 0.9667,
-      "p75_price_per_1000": 1.2635,
+      "p75_price_per_1000": 1.287,
       "max_price_per_1000": 2040,
-      "panels_sampled": 68,
+      "panels_sampled": 70,
       "url": "https://panelcompare.com/services/spotify/plays",
       "quotable_min_price_per_1000": 0.1,
       "quotable_max_price_per_1000": 8.6604,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1384,14 +1384,14 @@
       "min_price_per_1000": 0.25,
       "p25_price_per_1000": 1.08,
       "median_price_per_1000": 1.8,
-      "p75_price_per_1000": 2.10136,
+      "p75_price_per_1000": 2.10486,
       "max_price_per_1000": 13.3476,
       "panels_sampled": 62,
       "url": "https://panelcompare.com/services/spotify/monthly-listeners",
       "quotable_min_price_per_1000": 0.25,
       "quotable_max_price_per_1000": 13.3476,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1402,16 +1402,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0984,
-      "p25_price_per_1000": 0.31,
-      "median_price_per_1000": 0.45,
+      "p25_price_per_1000": 0.3148995,
+      "median_price_per_1000": 0.4504,
       "p75_price_per_1000": 1,
       "max_price_per_1000": 627.319,
-      "panels_sampled": 69,
+      "panels_sampled": 70,
       "url": "https://panelcompare.com/services/spotify/followers",
       "quotable_min_price_per_1000": 0.0984,
       "quotable_max_price_per_1000": 4.485,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1425,13 +1425,13 @@
       "p25_price_per_1000": 1.06,
       "median_price_per_1000": 1.08,
       "p75_price_per_1000": 1.08,
-      "max_price_per_1000": 57.75,
+      "max_price_per_1000": 57.7524,
       "panels_sampled": 22,
       "url": "https://panelcompare.com/services/spotify/playlist-followers",
       "quotable_min_price_per_1000": 0.23,
       "quotable_max_price_per_1000": 6,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1446,12 +1446,12 @@
       "median_price_per_1000": 1,
       "p75_price_per_1000": 1.3667,
       "max_price_per_1000": 60,
-      "panels_sampled": 45,
+      "panels_sampled": 46,
       "url": "https://panelcompare.com/services/spotify/playlist-plays",
       "quotable_min_price_per_1000": 0.1152,
-      "quotable_max_price_per_1000": 5.12,
+      "quotable_max_price_per_1000": 5.7767,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1463,15 +1463,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.095,
       "p25_price_per_1000": 0.35,
-      "median_price_per_1000": 0.68108,
-      "p75_price_per_1000": 1.84209,
-      "max_price_per_1000": 372.943,
+      "median_price_per_1000": 0.682165,
+      "p75_price_per_1000": 1.86363,
+      "max_price_per_1000": 356.378,
       "panels_sampled": 52,
       "url": "https://panelcompare.com/services/spotify/saves",
       "quotable_min_price_per_1000": 0.095,
       "quotable_max_price_per_1000": 5.88,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1484,14 +1484,14 @@
       "min_price_per_1000": 0.2917,
       "p25_price_per_1000": 0.38,
       "median_price_per_1000": 0.47,
-      "p75_price_per_1000": 1.03921,
+      "p75_price_per_1000": 1.095755,
       "max_price_per_1000": 7,
       "panels_sampled": 21,
       "url": "https://panelcompare.com/services/spotify/podcast-plays",
       "quotable_min_price_per_1000": 0.2917,
       "quotable_max_price_per_1000": 4,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "spotify",
@@ -1502,16 +1502,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.19,
-      "p25_price_per_1000": 0.8411,
+      "p25_price_per_1000": 0.842547,
       "median_price_per_1000": 0.9926,
-      "p75_price_per_1000": 1.2595,
+      "p75_price_per_1000": 1.2392500000000002,
       "max_price_per_1000": 3.192,
-      "panels_sampled": 39,
+      "panels_sampled": 40,
       "url": "https://panelcompare.com/services/spotify/album-plays",
       "quotable_min_price_per_1000": 0.19,
       "quotable_max_price_per_1000": 3.192,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitch",
@@ -1522,16 +1522,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.009,
-      "p25_price_per_1000": 0.14506,
-      "median_price_per_1000": 0.28,
-      "p75_price_per_1000": 0.9788,
-      "max_price_per_1000": 188.86,
-      "panels_sampled": 85,
+      "p25_price_per_1000": 0.14313599999999999,
+      "median_price_per_1000": 0.27643,
+      "p75_price_per_1000": 0.96875,
+      "max_price_per_1000": 188.685,
+      "panels_sampled": 84,
       "url": "https://panelcompare.com/services/twitch/followers",
       "quotable_min_price_per_1000": 0.0285,
       "quotable_max_price_per_1000": 2.7264,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitch",
@@ -1542,16 +1542,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.243,
-      "p25_price_per_1000": 4.6649,
-      "median_price_per_1000": 14.2569,
-      "p75_price_per_1000": 61.425,
+      "p25_price_per_1000": 4.62264,
+      "median_price_per_1000": 14.252,
+      "p75_price_per_1000": 61.554100000000005,
       "max_price_per_1000": 11250,
-      "panels_sampled": 49,
+      "panels_sampled": 48,
       "url": "https://panelcompare.com/services/twitch/live-viewers-1h",
-      "quotable_min_price_per_1000": 1.44778,
+      "quotable_min_price_per_1000": 1.44187,
       "quotable_max_price_per_1000": 142.025,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitch",
@@ -1562,16 +1562,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 1.5104,
-      "p25_price_per_1000": 1.9883350000000002,
+      "p25_price_per_1000": 1.9897850000000001,
       "median_price_per_1000": 310,
-      "p75_price_per_1000": 1795.945,
-      "max_price_per_1000": 8038.98,
+      "p75_price_per_1000": 1791.155,
+      "max_price_per_1000": 8017.55,
       "panels_sampled": 6,
       "url": "https://panelcompare.com/services/twitch/live-viewers-multi-hour",
       "quotable_min_price_per_1000": 116.25,
-      "quotable_max_price_per_1000": 2565.63,
+      "quotable_max_price_per_1000": 2558.79,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitch",
@@ -1582,16 +1582,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.04,
-      "p25_price_per_1000": 2.8024999999999998,
-      "median_price_per_1000": 9.163350000000001,
-      "p75_price_per_1000": 36.544250000000005,
+      "p25_price_per_1000": 2.7984,
+      "median_price_per_1000": 9.12,
+      "p75_price_per_1000": 36.09425,
       "max_price_per_1000": 1350,
       "panels_sampled": 50,
       "url": "https://panelcompare.com/services/twitch/channel-views",
       "quotable_min_price_per_1000": 0.9667,
       "quotable_max_price_per_1000": 89.6,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitch",
@@ -1602,16 +1602,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0081,
-      "p25_price_per_1000": 0.155275,
+      "p25_price_per_1000": 0.1509,
       "median_price_per_1000": 0.5,
       "p75_price_per_1000": 1.3,
       "max_price_per_1000": 32.76,
-      "panels_sampled": 45,
+      "panels_sampled": 44,
       "url": "https://panelcompare.com/services/twitch/clip-views",
       "quotable_min_price_per_1000": 0.05,
-      "quotable_max_price_per_1000": 3.43399026,
+      "quotable_max_price_per_1000": 3.54,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "twitch",
@@ -1631,7 +1631,7 @@
       "quotable_min_price_per_1000": 345.6,
       "quotable_max_price_per_1000": 7020,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1642,16 +1642,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.5557,
-      "p25_price_per_1000": 11.68164,
-      "median_price_per_1000": 19.5,
-      "p75_price_per_1000": 31.065,
-      "max_price_per_1000": 39000,
-      "panels_sampled": 79,
+      "p25_price_per_1000": 11.68128,
+      "median_price_per_1000": 19.225,
+      "p75_price_per_1000": 30.9401,
+      "max_price_per_1000": 39487.5,
+      "panels_sampled": 81,
       "url": "https://panelcompare.com/services/linkedin/company-followers",
       "quotable_min_price_per_1000": 3.8,
       "quotable_max_price_per_1000": 180,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1662,16 +1662,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 4.37,
-      "p25_price_per_1000": 14.3361,
+      "p25_price_per_1000": 14.1136,
       "median_price_per_1000": 19.14107,
-      "p75_price_per_1000": 25.915,
+      "p75_price_per_1000": 25.55,
       "max_price_per_1000": 150,
-      "panels_sampled": 52,
+      "panels_sampled": 53,
       "url": "https://panelcompare.com/services/linkedin/profile-followers",
       "quotable_min_price_per_1000": 4.37,
       "quotable_max_price_per_1000": 150,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1682,16 +1682,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 8.1,
-      "p25_price_per_1000": 29.7,
-      "median_price_per_1000": 55,
+      "p25_price_per_1000": 27.9609,
+      "median_price_per_1000": 54.4725,
       "p75_price_per_1000": 85.5,
       "max_price_per_1000": 25000,
-      "panels_sampled": 62,
+      "panels_sampled": 64,
       "url": "https://panelcompare.com/services/linkedin/connections",
       "quotable_min_price_per_1000": 8.1,
       "quotable_max_price_per_1000": 384,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1702,8 +1702,8 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.95,
-      "p25_price_per_1000": 12.1525,
-      "median_price_per_1000": 19.15,
+      "p25_price_per_1000": 12.145,
+      "median_price_per_1000": 19.2,
       "p75_price_per_1000": 31.35,
       "max_price_per_1000": 180,
       "panels_sampled": 76,
@@ -1711,7 +1711,7 @@
       "quotable_min_price_per_1000": 3.6,
       "quotable_max_price_per_1000": 180,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1722,16 +1722,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.828,
-      "p25_price_per_1000": 10.50315,
-      "median_price_per_1000": 33.15,
-      "p75_price_per_1000": 100.53620000000001,
+      "p25_price_per_1000": 9.3596425,
+      "median_price_per_1000": 30.664,
+      "p75_price_per_1000": 95.4144,
       "max_price_per_1000": 7800,
-      "panels_sampled": 67,
+      "panels_sampled": 68,
       "url": "https://panelcompare.com/services/linkedin/comments",
       "quotable_min_price_per_1000": 4.5,
-      "quotable_max_price_per_1000": 330,
+      "quotable_max_price_per_1000": 306,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1742,16 +1742,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.145,
-      "p25_price_per_1000": 0.99644425,
-      "median_price_per_1000": 2.28101,
+      "p25_price_per_1000": 1,
+      "median_price_per_1000": 2.3388,
       "p75_price_per_1000": 45.6,
       "max_price_per_1000": 1408,
       "panels_sampled": 63,
       "url": "https://panelcompare.com/services/linkedin/shares",
-      "quotable_min_price_per_1000": 0.2304,
-      "quotable_max_price_per_1000": 22.325,
+      "quotable_min_price_per_1000": 0.25,
+      "quotable_max_price_per_1000": 22.932,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1771,7 +1771,7 @@
       "quotable_min_price_per_1000": 15.7383,
       "quotable_max_price_per_1000": 1166.2,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "linkedin",
@@ -1782,16 +1782,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 11.319,
-      "p25_price_per_1000": 50.5362,
-      "median_price_per_1000": 66.5,
-      "p75_price_per_1000": 102.1944,
+      "p25_price_per_1000": 50.96465,
+      "median_price_per_1000": 66.8875,
+      "p75_price_per_1000": 104.2566,
       "max_price_per_1000": 330,
-      "panels_sampled": 41,
+      "panels_sampled": 42,
       "url": "https://panelcompare.com/services/linkedin/group-members",
       "quotable_min_price_per_1000": 11.319,
       "quotable_max_price_per_1000": 330,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "threads",
@@ -1802,16 +1802,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.475,
-      "p25_price_per_1000": 2.38,
-      "median_price_per_1000": 6.48,
-      "p75_price_per_1000": 13.8981,
-      "max_price_per_1000": 6323.21,
-      "panels_sampled": 66,
+      "p25_price_per_1000": 2.1975000000000002,
+      "median_price_per_1000": 6.104128,
+      "p75_price_per_1000": 13.579975000000001,
+      "max_price_per_1000": 6334.07,
+      "panels_sampled": 68,
       "url": "https://panelcompare.com/services/threads/followers",
-      "quotable_min_price_per_1000": 0.65,
-      "quotable_max_price_per_1000": 63.84,
+      "quotable_min_price_per_1000": 0.612,
+      "quotable_max_price_per_1000": 60.8,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "threads",
@@ -1822,16 +1822,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.475,
-      "p25_price_per_1000": 1.67375,
-      "median_price_per_1000": 5.1368,
-      "p75_price_per_1000": 9,
-      "max_price_per_1000": 365.037,
-      "panels_sampled": 65,
+      "p25_price_per_1000": 1.43,
+      "median_price_per_1000": 5.04,
+      "p75_price_per_1000": 8.9006,
+      "max_price_per_1000": 377.64,
+      "panels_sampled": 67,
       "url": "https://panelcompare.com/services/threads/likes",
       "quotable_min_price_per_1000": 0.52,
-      "quotable_max_price_per_1000": 48,
+      "quotable_max_price_per_1000": 49.2505,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "threads",
@@ -1841,17 +1841,17 @@
       "unit": "reposts",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 1.41,
+      "min_price_per_1000": 1.48,
       "p25_price_per_1000": 5.5,
-      "median_price_per_1000": 10.146149999999999,
+      "median_price_per_1000": 9.975570000000001,
       "p75_price_per_1000": 15.584544,
       "max_price_per_1000": 95.823,
       "panels_sampled": 26,
       "url": "https://panelcompare.com/services/threads/reposts",
-      "quotable_min_price_per_1000": 1.41,
+      "quotable_min_price_per_1000": 1.48,
       "quotable_max_price_per_1000": 95.823,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "threads",
@@ -1865,13 +1865,13 @@
       "p25_price_per_1000": 2,
       "median_price_per_1000": 3.6,
       "p75_price_per_1000": 5.6284,
-      "max_price_per_1000": 17.3278,
+      "max_price_per_1000": 17.3272,
       "panels_sampled": 18,
       "url": "https://panelcompare.com/services/threads/views",
       "quotable_min_price_per_1000": 0.5,
-      "quotable_max_price_per_1000": 17.3278,
+      "quotable_max_price_per_1000": 17.3272,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "threads",
@@ -1882,16 +1882,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.266,
-      "p25_price_per_1000": 7.92,
-      "median_price_per_1000": 15.84,
-      "p75_price_per_1000": 119.35,
-      "max_price_per_1000": 2529.28,
+      "p25_price_per_1000": 8.1675,
+      "median_price_per_1000": 15.88672,
+      "p75_price_per_1000": 119.175,
+      "max_price_per_1000": 2533.63,
       "panels_sampled": 57,
       "url": "https://panelcompare.com/services/threads/comments",
       "quotable_min_price_per_1000": 3.51,
       "quotable_max_price_per_1000": 158.2308,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "snapchat",
@@ -1901,17 +1901,17 @@
       "unit": "followers",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 4,
-      "p25_price_per_1000": 25.4363,
-      "median_price_per_1000": 38.15501,
+      "min_price_per_1000": 3.70656,
+      "p25_price_per_1000": 24.44,
+      "median_price_per_1000": 36.9091,
       "p75_price_per_1000": 53.5535,
       "max_price_per_1000": 449.91,
-      "panels_sampled": 64,
+      "panels_sampled": 66,
       "url": "https://panelcompare.com/services/snapchat/followers",
-      "quotable_min_price_per_1000": 4,
+      "quotable_min_price_per_1000": 3.70656,
       "quotable_max_price_per_1000": 178.8,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "snapchat",
@@ -1923,15 +1923,15 @@
       "currency": "USD",
       "min_price_per_1000": 1.0752,
       "p25_price_per_1000": 4.032,
-      "median_price_per_1000": 7.3,
+      "median_price_per_1000": 7.36128,
       "p75_price_per_1000": 30.4003,
       "max_price_per_1000": 590.28,
       "panels_sampled": 30,
       "url": "https://panelcompare.com/services/snapchat/story-views",
       "quotable_min_price_per_1000": 1.0752,
-      "quotable_max_price_per_1000": 72.1092,
+      "quotable_max_price_per_1000": 70.2047,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "snapchat",
@@ -1943,15 +1943,15 @@
       "currency": "USD",
       "min_price_per_1000": 2.63,
       "p25_price_per_1000": 5.6357,
-      "median_price_per_1000": 7.506225000000001,
-      "p75_price_per_1000": 12.8009,
+      "median_price_per_1000": 7.41,
+      "p75_price_per_1000": 12.1881,
       "max_price_per_1000": 700.98,
       "panels_sampled": 33,
       "url": "https://panelcompare.com/services/snapchat/spotlight-views",
       "quotable_min_price_per_1000": 2.63,
-      "quotable_max_price_per_1000": 75.0447,
+      "quotable_max_price_per_1000": 72.8379,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "pinterest",
@@ -1971,7 +1971,7 @@
       "quotable_min_price_per_1000": 10.38,
       "quotable_max_price_per_1000": 13.2864,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "pinterest",
@@ -1985,13 +1985,13 @@
       "p25_price_per_1000": 4.18,
       "median_price_per_1000": 9,
       "p75_price_per_1000": 19.95,
-      "max_price_per_1000": 105.36585366,
+      "max_price_per_1000": 105.29805204,
       "panels_sampled": 48,
       "url": "https://panelcompare.com/services/pinterest/saves",
       "quotable_min_price_per_1000": 1.0395,
       "quotable_max_price_per_1000": 66.725,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "pinterest",
@@ -2002,16 +2002,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.625,
-      "p25_price_per_1000": 2.5428925,
-      "median_price_per_1000": 6.211985,
-      "p75_price_per_1000": 10.4124,
+      "p25_price_per_1000": 2.5,
+      "median_price_per_1000": 6.03608,
+      "p75_price_per_1000": 10.3207,
       "max_price_per_1000": 144.6,
-      "panels_sampled": 51,
+      "panels_sampled": 52,
       "url": "https://panelcompare.com/services/pinterest/likes",
       "quotable_min_price_per_1000": 0.625,
-      "quotable_max_price_per_1000": 61.175,
+      "quotable_max_price_per_1000": 45,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "pinterest",
@@ -2031,7 +2031,7 @@
       "quotable_min_price_per_1000": 1.07,
       "quotable_max_price_per_1000": 21.6,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "pinterest",
@@ -2042,16 +2042,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 1.18,
-      "p25_price_per_1000": 7.3573249999999994,
+      "p25_price_per_1000": 7.687595,
       "median_price_per_1000": 12.83,
-      "p75_price_per_1000": 24.976025,
+      "p75_price_per_1000": 25.108675,
       "max_price_per_1000": 211.25,
       "panels_sampled": 36,
       "url": "https://panelcompare.com/services/pinterest/board-followers",
       "quotable_min_price_per_1000": 1.5165,
       "quotable_max_price_per_1000": 108.751,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "pinterest",
@@ -2062,7 +2062,7 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 4.65,
-      "p25_price_per_1000": 14.0675,
+      "p25_price_per_1000": 14.1119,
       "median_price_per_1000": 37.829,
       "p75_price_per_1000": 51.9935,
       "max_price_per_1000": 324.24,
@@ -2071,7 +2071,7 @@
       "quotable_min_price_per_1000": 4.65,
       "quotable_max_price_per_1000": 324.24,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "soundcloud",
@@ -2082,16 +2082,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.01,
-      "p25_price_per_1000": 1.134,
-      "median_price_per_1000": 2.2739,
-      "p75_price_per_1000": 13.1859,
-      "max_price_per_1000": 216.58536588,
-      "panels_sampled": 55,
+      "p25_price_per_1000": 1.1085,
+      "median_price_per_1000": 2.2975899999999996,
+      "p75_price_per_1000": 13.076925,
+      "max_price_per_1000": 216.44599578,
+      "panels_sampled": 56,
       "url": "https://panelcompare.com/services/soundcloud/plays",
       "quotable_min_price_per_1000": 0.25,
-      "quotable_max_price_per_1000": 21.76,
+      "quotable_max_price_per_1000": 22.1219,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "soundcloud",
@@ -2101,17 +2101,17 @@
       "unit": "likes",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 1.25,
-      "p25_price_per_1000": 9.26825,
-      "median_price_per_1000": 13.1859,
-      "p75_price_per_1000": 22.61775,
+      "min_price_per_1000": 1,
+      "p25_price_per_1000": 9.1728,
+      "median_price_per_1000": 13.048,
+      "p75_price_per_1000": 23.5,
       "max_price_per_1000": 105,
-      "panels_sampled": 48,
+      "panels_sampled": 49,
       "url": "https://panelcompare.com/services/soundcloud/likes",
       "quotable_min_price_per_1000": 1.5,
       "quotable_max_price_per_1000": 105,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "soundcloud",
@@ -2122,16 +2122,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.987,
-      "p25_price_per_1000": 9.3063,
+      "p25_price_per_1000": 9.04867,
       "median_price_per_1000": 14.85,
-      "p75_price_per_1000": 37.23,
-      "max_price_per_1000": 109.07,
-      "panels_sampled": 45,
+      "p75_price_per_1000": 36.4,
+      "max_price_per_1000": 119.98,
+      "panels_sampled": 46,
       "url": "https://panelcompare.com/services/soundcloud/reposts",
       "quotable_min_price_per_1000": 1.551,
-      "quotable_max_price_per_1000": 109.07,
+      "quotable_max_price_per_1000": 119.98,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "soundcloud",
@@ -2141,17 +2141,17 @@
       "unit": "followers",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 1.25,
-      "p25_price_per_1000": 10.12415,
-      "median_price_per_1000": 15,
-      "p75_price_per_1000": 27.095,
-      "max_price_per_1000": 261.62,
-      "panels_sampled": 51,
+      "min_price_per_1000": 0.95,
+      "p25_price_per_1000": 10.0082,
+      "median_price_per_1000": 14.8,
+      "p75_price_per_1000": 27.7894,
+      "max_price_per_1000": 287.78,
+      "panels_sampled": 52,
       "url": "https://panelcompare.com/services/soundcloud/followers",
       "quotable_min_price_per_1000": 2.7,
       "quotable_max_price_per_1000": 139.65,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "soundcloud",
@@ -2162,16 +2162,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 4.35,
-      "p25_price_per_1000": 25.3476,
-      "median_price_per_1000": 43.4288,
-      "p75_price_per_1000": 63.805,
+      "p25_price_per_1000": 24.759999999999998,
+      "median_price_per_1000": 43.125,
+      "p75_price_per_1000": 62.5,
       "max_price_per_1000": 405,
-      "panels_sampled": 42,
+      "panels_sampled": 43,
       "url": "https://panelcompare.com/services/soundcloud/comments",
       "quotable_min_price_per_1000": 4.35,
       "quotable_max_price_per_1000": 405,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "soundcloud",
@@ -2191,7 +2191,7 @@
       "quotable_min_price_per_1000": 0.6,
       "quotable_max_price_per_1000": 3.78,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "discord",
@@ -2202,7 +2202,7 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 1.045,
-      "p25_price_per_1000": 3.7776899999999998,
+      "p25_price_per_1000": 3.79035,
       "median_price_per_1000": 6.3,
       "p75_price_per_1000": 15.5325,
       "max_price_per_1000": 175.5,
@@ -2211,7 +2211,7 @@
       "quotable_min_price_per_1000": 1.045,
       "quotable_max_price_per_1000": 61.74,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "discord",
@@ -2222,16 +2222,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 2.7,
-      "p25_price_per_1000": 3.51,
-      "median_price_per_1000": 4.0363,
-      "p75_price_per_1000": 4.551325,
-      "max_price_per_1000": 4.8253,
+      "p25_price_per_1000": 3.24,
+      "median_price_per_1000": 3.9776,
+      "p75_price_per_1000": 4.07225,
+      "max_price_per_1000": 4.46,
       "panels_sampled": 5,
       "url": "https://panelcompare.com/services/discord/members-online",
       "quotable_min_price_per_1000": 2.7,
-      "quotable_max_price_per_1000": 4.8253,
+      "quotable_max_price_per_1000": 4.46,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "discord",
@@ -2251,7 +2251,7 @@
       "quotable_min_price_per_1000": null,
       "quotable_max_price_per_1000": null,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "discord",
@@ -2264,14 +2264,14 @@
       "min_price_per_1000": 2.1717,
       "p25_price_per_1000": 3.2194000000000003,
       "median_price_per_1000": 4.4,
-      "p75_price_per_1000": 5.65003,
+      "p75_price_per_1000": 5.600445000000001,
       "max_price_per_1000": 90,
       "panels_sampled": 24,
       "url": "https://panelcompare.com/services/discord/reactions",
       "quotable_min_price_per_1000": 2.1717,
-      "quotable_max_price_per_1000": 21.1601,
+      "quotable_max_price_per_1000": 21.1577,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reddit",
@@ -2283,15 +2283,15 @@
       "currency": "USD",
       "min_price_per_1000": 3.5,
       "p25_price_per_1000": 10.74485,
-      "median_price_per_1000": 20.064999999999998,
+      "median_price_per_1000": 20.07,
       "p75_price_per_1000": 31.814,
-      "max_price_per_1000": 362.92682928,
+      "max_price_per_1000": 362.6932902,
       "panels_sampled": 42,
       "url": "https://panelcompare.com/services/reddit/upvotes",
       "quotable_min_price_per_1000": 3.5,
       "quotable_max_price_per_1000": 184.62,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reddit",
@@ -2304,14 +2304,14 @@
       "min_price_per_1000": 10.45,
       "p25_price_per_1000": 15.646875,
       "median_price_per_1000": 24.58,
-      "p75_price_per_1000": 39.61485,
+      "p75_price_per_1000": 39.67755,
       "max_price_per_1000": 135,
       "panels_sampled": 20,
       "url": "https://panelcompare.com/services/reddit/downvotes",
       "quotable_min_price_per_1000": 10.45,
       "quotable_max_price_per_1000": 135,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reddit",
@@ -2325,13 +2325,13 @@
       "p25_price_per_1000": 2.79,
       "median_price_per_1000": 8.05,
       "p75_price_per_1000": 12.65,
-      "max_price_per_1000": 436.09756098,
+      "max_price_per_1000": 435.81693744,
       "panels_sampled": 44,
       "url": "https://panelcompare.com/services/reddit/subscribers",
       "quotable_min_price_per_1000": 0.84,
       "quotable_max_price_per_1000": 67.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reddit",
@@ -2342,8 +2342,8 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0418,
-      "p25_price_per_1000": 12.6125,
-      "median_price_per_1000": 46.11,
+      "p25_price_per_1000": 13.001075,
+      "median_price_per_1000": 46.309250000000006,
       "p75_price_per_1000": 87.4,
       "max_price_per_1000": 427.5,
       "panels_sampled": 31,
@@ -2351,7 +2351,7 @@
       "quotable_min_price_per_1000": 5.225,
       "quotable_max_price_per_1000": 427.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reddit",
@@ -2371,7 +2371,7 @@
       "quotable_min_price_per_1000": 0.04,
       "quotable_max_price_per_1000": 2,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reddit",
@@ -2391,7 +2391,7 @@
       "quotable_min_price_per_1000": 1.12,
       "quotable_max_price_per_1000": 108.81,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "kick",
@@ -2402,16 +2402,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.076,
-      "p25_price_per_1000": 0.5912,
-      "median_price_per_1000": 1.29647,
-      "p75_price_per_1000": 6.304725,
+      "p25_price_per_1000": 0.59003875,
+      "median_price_per_1000": 1.2405,
+      "p75_price_per_1000": 6.2625,
       "max_price_per_1000": 228.1475,
-      "panels_sampled": 59,
+      "panels_sampled": 60,
       "url": "https://panelcompare.com/services/kick/followers",
       "quotable_min_price_per_1000": 0.1367,
-      "quotable_max_price_per_1000": 12.6,
+      "quotable_max_price_per_1000": 12,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "kick",
@@ -2422,16 +2422,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0043,
-      "p25_price_per_1000": 0.49219999999999997,
-      "median_price_per_1000": 1.8735,
+      "p25_price_per_1000": 0.48,
+      "median_price_per_1000": 1.83392,
       "p75_price_per_1000": 10,
       "max_price_per_1000": 94330.78,
       "panels_sampled": 73,
       "url": "https://panelcompare.com/services/kick/live-viewers",
-      "quotable_min_price_per_1000": 0.1881,
-      "quotable_max_price_per_1000": 18.6886,
+      "quotable_min_price_per_1000": 0.185223,
+      "quotable_max_price_per_1000": 18.0928,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "kick",
@@ -2442,16 +2442,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.009,
-      "p25_price_per_1000": 0.051375000000000004,
-      "median_price_per_1000": 0.47325,
-      "p75_price_per_1000": 2.5663750000000003,
+      "p25_price_per_1000": 0.0505,
+      "median_price_per_1000": 0.48,
+      "p75_price_per_1000": 2.575,
       "max_price_per_1000": 1081.2438,
-      "panels_sampled": 32,
+      "panels_sampled": 31,
       "url": "https://panelcompare.com/services/kick/views",
       "quotable_min_price_per_1000": 0.05,
       "quotable_max_price_per_1000": 4.3141,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "rumble",
@@ -2464,14 +2464,14 @@
       "min_price_per_1000": 0.5472,
       "p25_price_per_1000": 1.08,
       "median_price_per_1000": 1.536,
-      "p75_price_per_1000": 1.69,
+      "p75_price_per_1000": 1.6384,
       "max_price_per_1000": 5.625,
       "panels_sampled": 33,
       "url": "https://panelcompare.com/services/rumble/views",
       "quotable_min_price_per_1000": 0.5472,
       "quotable_max_price_per_1000": 5.625,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "rumble",
@@ -2502,16 +2502,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 2.5,
-      "p25_price_per_1000": 10.45485,
-      "median_price_per_1000": 12.97565,
-      "p75_price_per_1000": 23.843125,
+      "p25_price_per_1000": 10.3194,
+      "median_price_per_1000": 12.825,
+      "p75_price_per_1000": 23.186875,
       "max_price_per_1000": 48,
       "panels_sampled": 17,
       "url": "https://panelcompare.com/services/rumble/likes",
       "quotable_min_price_per_1000": 2.5,
       "quotable_max_price_per_1000": 48,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "rumble",
@@ -2522,16 +2522,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.76,
-      "p25_price_per_1000": 2.83,
-      "median_price_per_1000": 5.65,
-      "p75_price_per_1000": 17.6298,
-      "max_price_per_1000": 563.2971,
+      "p25_price_per_1000": 2.95,
+      "median_price_per_1000": 5.8008,
+      "p75_price_per_1000": 17.5283,
+      "max_price_per_1000": 560.1143,
       "panels_sampled": 14,
       "url": "https://panelcompare.com/services/rumble/live-viewers",
       "quotable_min_price_per_1000": 0.76,
-      "quotable_max_price_per_1000": 47.6936,
+      "quotable_max_price_per_1000": 47.4867,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "shazam",
@@ -2542,7 +2542,7 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 1,
-      "p25_price_per_1000": 2.21575,
+      "p25_price_per_1000": 2.223565,
       "median_price_per_1000": 5.09,
       "p75_price_per_1000": 15,
       "max_price_per_1000": 22.5,
@@ -2551,7 +2551,7 @@
       "quotable_min_price_per_1000": 1,
       "quotable_max_price_per_1000": 22.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "apple-music",
@@ -2564,14 +2564,14 @@
       "min_price_per_1000": 0.53,
       "p25_price_per_1000": 6.254125,
       "median_price_per_1000": 8.6086,
-      "p75_price_per_1000": 11.4785,
-      "max_price_per_1000": 5660.1574,
+      "p75_price_per_1000": 11.6128,
+      "max_price_per_1000": 5094.1431,
       "panels_sampled": 34,
       "url": "https://panelcompare.com/services/apple-music/plays",
       "quotable_min_price_per_1000": 1.75,
       "quotable_max_price_per_1000": 63.97664,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "deezer",
@@ -2591,7 +2591,7 @@
       "quotable_min_price_per_1000": 0.4,
       "quotable_max_price_per_1000": 3.75,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "deezer",
@@ -2602,8 +2602,8 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.52,
-      "p25_price_per_1000": 2.43898,
-      "median_price_per_1000": 6.88096,
+      "p25_price_per_1000": 2.4499825,
+      "median_price_per_1000": 6.902965,
       "p75_price_per_1000": 12.100000000000001,
       "max_price_per_1000": 13.5,
       "panels_sampled": 6,
@@ -2611,7 +2611,7 @@
       "quotable_min_price_per_1000": 1.998,
       "quotable_max_price_per_1000": 13.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tidal",
@@ -2622,16 +2622,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 4.725,
-      "p25_price_per_1000": 10.823675,
+      "p25_price_per_1000": 10.85395,
       "median_price_per_1000": 14.96496,
-      "p75_price_per_1000": 29.051949999999998,
+      "p75_price_per_1000": 29.1124,
       "max_price_per_1000": 114,
       "panels_sampled": 12,
       "url": "https://panelcompare.com/services/tidal/plays",
       "quotable_min_price_per_1000": 4.725,
       "quotable_max_price_per_1000": 114,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "audiomack",
@@ -2642,16 +2642,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.02,
-      "p25_price_per_1000": 2.6688725,
+      "p25_price_per_1000": 2.4016,
       "median_price_per_1000": 6.5,
       "p75_price_per_1000": 11.5,
       "max_price_per_1000": 33.8,
-      "panels_sampled": 41,
+      "panels_sampled": 42,
       "url": "https://panelcompare.com/services/audiomack/plays",
       "quotable_min_price_per_1000": 0.65,
       "quotable_max_price_per_1000": 33.8,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "audiomack",
@@ -2664,14 +2664,14 @@
       "min_price_per_1000": 0.2,
       "p25_price_per_1000": 0.91,
       "median_price_per_1000": 1.56,
-      "p75_price_per_1000": 3.8325,
+      "p75_price_per_1000": 3.815,
       "max_price_per_1000": 40.8135,
-      "panels_sampled": 41,
+      "panels_sampled": 42,
       "url": "https://panelcompare.com/services/audiomack/followers",
       "quotable_min_price_per_1000": 0.2,
       "quotable_max_price_per_1000": 15.36,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "mixcloud",
@@ -2683,15 +2683,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.55,
       "p25_price_per_1000": 0.671,
-      "median_price_per_1000": 1.26,
-      "p75_price_per_1000": 1.52,
+      "median_price_per_1000": 1.19,
+      "p75_price_per_1000": 1.526345,
       "max_price_per_1000": 4.5,
       "panels_sampled": 17,
       "url": "https://panelcompare.com/services/mixcloud/plays",
       "quotable_min_price_per_1000": 0.55,
       "quotable_max_price_per_1000": 4.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "vimeo",
@@ -2702,16 +2702,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.3,
-      "p25_price_per_1000": 0.6078,
-      "median_price_per_1000": 0.945,
-      "p75_price_per_1000": 1.8111899999999999,
+      "p25_price_per_1000": 0.6039,
+      "median_price_per_1000": 0.9424999999999999,
+      "p75_price_per_1000": 1.7649275,
       "max_price_per_1000": 108.541,
       "panels_sampled": 25,
       "url": "https://panelcompare.com/services/vimeo/views",
       "quotable_min_price_per_1000": 0.3,
       "quotable_max_price_per_1000": 3.888,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "vimeo",
@@ -2731,7 +2731,7 @@
       "quotable_min_price_per_1000": 3.6,
       "quotable_max_price_per_1000": 37.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "vk",
@@ -2742,16 +2742,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.001,
-      "p25_price_per_1000": 0.04508075,
-      "median_price_per_1000": 0.1265,
-      "p75_price_per_1000": 6.42074,
-      "max_price_per_1000": 434.131,
-      "panels_sampled": 43,
+      "p25_price_per_1000": 0.045341,
+      "median_price_per_1000": 0.121171,
+      "p75_price_per_1000": 5.9577,
+      "max_price_per_1000": 434.876,
+      "panels_sampled": 45,
       "url": "https://panelcompare.com/services/vk/views",
-      "quotable_min_price_per_1000": 0.0127,
+      "quotable_min_price_per_1000": 0.0122179,
       "quotable_max_price_per_1000": 1.09,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "vk",
@@ -2762,16 +2762,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.22,
-      "p25_price_per_1000": 0.57165,
-      "median_price_per_1000": 1.17,
+      "p25_price_per_1000": 0.57,
+      "median_price_per_1000": 1.1554,
       "p75_price_per_1000": 3.0464,
       "max_price_per_1000": 269.82,
-      "panels_sampled": 37,
+      "panels_sampled": 38,
       "url": "https://panelcompare.com/services/vk/likes",
       "quotable_min_price_per_1000": 0.22,
       "quotable_max_price_per_1000": 10,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "vk",
@@ -2782,16 +2782,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0114,
-      "p25_price_per_1000": 1.0625,
-      "median_price_per_1000": 2.7,
-      "p75_price_per_1000": 9.87305,
-      "max_price_per_1000": 282.269,
-      "panels_sampled": 45,
+      "p25_price_per_1000": 1.045,
+      "median_price_per_1000": 2.625,
+      "p75_price_per_1000": 9.7461,
+      "max_price_per_1000": 279.876,
+      "panels_sampled": 47,
       "url": "https://panelcompare.com/services/vk/followers",
       "quotable_min_price_per_1000": 0.3325,
       "quotable_max_price_per_1000": 26.07,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "whatsapp",
@@ -2802,16 +2802,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.05,
-      "p25_price_per_1000": 2.52657,
-      "median_price_per_1000": 4.12,
-      "p75_price_per_1000": 7.2236,
+      "p25_price_per_1000": 2.6943,
+      "median_price_per_1000": 4.1745,
+      "p75_price_per_1000": 7.36,
       "max_price_per_1000": 90,
       "panels_sampled": 76,
       "url": "https://panelcompare.com/services/whatsapp/channel-followers",
-      "quotable_min_price_per_1000": 0.415782,
+      "quotable_min_price_per_1000": 0.50466,
       "quotable_max_price_per_1000": 38.4,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "whatsapp",
@@ -2822,16 +2822,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.0184,
-      "p25_price_per_1000": 0.924,
-      "median_price_per_1000": 1.42,
-      "p75_price_per_1000": 4.2,
-      "max_price_per_1000": 475.2853,
+      "p25_price_per_1000": 0.95,
+      "median_price_per_1000": 1.3782,
+      "p75_price_per_1000": 3.96816,
+      "max_price_per_1000": 475.2826,
       "panels_sampled": 64,
       "url": "https://panelcompare.com/services/whatsapp/channel-reactions",
       "quotable_min_price_per_1000": 0.2757,
       "quotable_max_price_per_1000": 12.6,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "quora",
@@ -2844,14 +2844,14 @@
       "min_price_per_1000": 0.168,
       "p25_price_per_1000": 0.2875,
       "median_price_per_1000": 0.7,
-      "p75_price_per_1000": 2.1125,
-      "max_price_per_1000": 10828.126,
+      "p75_price_per_1000": 2.04,
+      "max_price_per_1000": 10828.127,
       "panels_sampled": 39,
       "url": "https://panelcompare.com/services/quora/answer-views",
       "quotable_min_price_per_1000": 0.168,
       "quotable_max_price_per_1000": 6,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "quora",
@@ -2871,7 +2871,7 @@
       "quotable_min_price_per_1000": 1.57,
       "quotable_max_price_per_1000": 36.1,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "quora",
@@ -2882,16 +2882,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.2,
-      "p25_price_per_1000": 3.73,
-      "median_price_per_1000": 9,
-      "p75_price_per_1000": 17.0212,
+      "p25_price_per_1000": 3.7,
+      "median_price_per_1000": 8.8204,
+      "p75_price_per_1000": 16.5979,
       "max_price_per_1000": 195,
       "panels_sampled": 39,
       "url": "https://panelcompare.com/services/quora/followers",
       "quotable_min_price_per_1000": 1.57,
       "quotable_max_price_per_1000": 84.71,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "medium",
@@ -2904,14 +2904,14 @@
       "min_price_per_1000": 3.125,
       "p25_price_per_1000": 7.7,
       "median_price_per_1000": 11.628,
-      "p75_price_per_1000": 23.7841,
-      "max_price_per_1000": 69.3019,
+      "p75_price_per_1000": 23.7842,
+      "max_price_per_1000": 69.3029,
       "panels_sampled": 20,
       "url": "https://panelcompare.com/services/medium/claps",
       "quotable_min_price_per_1000": 3.125,
-      "quotable_max_price_per_1000": 69.3019,
+      "quotable_max_price_per_1000": 69.3029,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "medium",
@@ -2924,14 +2924,14 @@
       "min_price_per_1000": 5,
       "p25_price_per_1000": 14.375,
       "median_price_per_1000": 19.6,
-      "p75_price_per_1000": 39.95,
+      "p75_price_per_1000": 40.0399,
       "max_price_per_1000": 162.514,
       "panels_sampled": 24,
       "url": "https://panelcompare.com/services/medium/followers",
       "quotable_min_price_per_1000": 5,
       "quotable_max_price_per_1000": 162.514,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "github",
@@ -2951,7 +2951,7 @@
       "quotable_min_price_per_1000": 6.75,
       "quotable_max_price_per_1000": 337.176,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "github",
@@ -2971,7 +2971,7 @@
       "quotable_min_price_per_1000": 4.5,
       "quotable_max_price_per_1000": 235,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "github",
@@ -2985,13 +2985,13 @@
       "p25_price_per_1000": 60.7498,
       "median_price_per_1000": 72.3,
       "p75_price_per_1000": 103.9143,
-      "max_price_per_1000": 289.75609758,
+      "max_price_per_1000": 289.56964302,
       "panels_sampled": 14,
       "url": "https://panelcompare.com/services/github/comments",
       "quotable_min_price_per_1000": 18.62,
-      "quotable_max_price_per_1000": 289.75609758,
+      "quotable_max_price_per_1000": 289.56964302,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "line",
@@ -3005,13 +3005,13 @@
       "p25_price_per_1000": 38.75,
       "median_price_per_1000": 57.3563,
       "p75_price_per_1000": 82.9966,
-      "max_price_per_1000": 525.0015,
+      "max_price_per_1000": 475,
       "panels_sampled": 30,
       "url": "https://panelcompare.com/services/line/official-account-followers",
       "quotable_min_price_per_1000": 12.5,
-      "quotable_max_price_per_1000": 525.0015,
+      "quotable_max_price_per_1000": 475,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "line",
@@ -3031,7 +3031,7 @@
       "quotable_min_price_per_1000": 114,
       "quotable_max_price_per_1000": 478.415,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "likee",
@@ -3044,14 +3044,14 @@
       "min_price_per_1000": 0.334,
       "p25_price_per_1000": 2.75,
       "median_price_per_1000": 7,
-      "p75_price_per_1000": 14.4383,
-      "max_price_per_1000": 195.769,
+      "p75_price_per_1000": 14.4403,
+      "max_price_per_1000": 196.216,
       "panels_sampled": 29,
       "url": "https://panelcompare.com/services/likee/views",
-      "quotable_min_price_per_1000": 0.75989,
-      "quotable_max_price_per_1000": 55.9342,
+      "quotable_min_price_per_1000": 0.76044,
+      "quotable_max_price_per_1000": 56.0619,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "likee",
@@ -3063,15 +3063,15 @@
       "currency": "USD",
       "min_price_per_1000": 1.05,
       "p25_price_per_1000": 3.671405,
-      "median_price_per_1000": 6.2475000000000005,
+      "median_price_per_1000": 6.2524999999999995,
       "p75_price_per_1000": 8.71331,
-      "max_price_per_1000": 31.3207,
+      "max_price_per_1000": 32.5938,
       "panels_sampled": 24,
       "url": "https://panelcompare.com/services/likee/likes",
       "quotable_min_price_per_1000": 1.05,
-      "quotable_max_price_per_1000": 31.3207,
+      "quotable_max_price_per_1000": 32.5938,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "likee",
@@ -3083,15 +3083,15 @@
       "currency": "USD",
       "min_price_per_1000": 3.08,
       "p25_price_per_1000": 7.0375,
-      "median_price_per_1000": 12.92215,
-      "p75_price_per_1000": 19.14195,
+      "median_price_per_1000": 12.956299999999999,
+      "p75_price_per_1000": 19.152725,
       "max_price_per_1000": 50.7,
       "panels_sampled": 24,
       "url": "https://panelcompare.com/services/likee/followers",
       "quotable_min_price_per_1000": 3.08,
       "quotable_max_price_per_1000": 50.7,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "bigo",
@@ -3111,7 +3111,7 @@
       "quotable_min_price_per_1000": 0.3419,
       "quotable_max_price_per_1000": 25.8568,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "steam",
@@ -3125,13 +3125,13 @@
       "p25_price_per_1000": 1.8399999999999999,
       "median_price_per_1000": 2.2845,
       "p75_price_per_1000": 4.42935,
-      "max_price_per_1000": 38.04878049,
+      "max_price_per_1000": 38.02429656,
       "panels_sampled": 6,
       "url": "https://panelcompare.com/services/steam/likes-favorites",
       "quotable_min_price_per_1000": 1.49,
       "quotable_max_price_per_1000": 20.0658,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "steam",
@@ -3151,7 +3151,7 @@
       "quotable_min_price_per_1000": 2.235,
       "quotable_max_price_per_1000": 20.0658,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "roblox",
@@ -3163,15 +3163,15 @@
       "currency": "USD",
       "min_price_per_1000": 0.596,
       "p25_price_per_1000": 1.32125,
-      "median_price_per_1000": 3,
-      "p75_price_per_1000": 5.2158999999999995,
-      "max_price_per_1000": 12.2231,
+      "median_price_per_1000": 3.09,
+      "p75_price_per_1000": 5.1909,
+      "max_price_per_1000": 12.2249,
       "panels_sampled": 18,
       "url": "https://panelcompare.com/services/roblox/followers",
       "quotable_min_price_per_1000": 0.596,
-      "quotable_max_price_per_1000": 12.2231,
+      "quotable_max_price_per_1000": 12.2249,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "behance",
@@ -3182,16 +3182,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 2.5,
-      "p25_price_per_1000": 5.25,
-      "median_price_per_1000": 10.5,
-      "p75_price_per_1000": 13.1263,
-      "max_price_per_1000": 26.2525,
+      "p25_price_per_1000": 4.95,
+      "median_price_per_1000": 9.9,
+      "p75_price_per_1000": 11.8137,
+      "max_price_per_1000": 23.6275,
       "panels_sampled": 3,
       "url": "https://panelcompare.com/services/behance/appreciations",
       "quotable_min_price_per_1000": 2.5,
-      "quotable_max_price_per_1000": 26.2525,
+      "quotable_max_price_per_1000": 23.6275,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "behance",
@@ -3201,17 +3201,17 @@
       "unit": "followers",
       "day": "2026-12-16",
       "currency": "USD",
-      "min_price_per_1000": 11.1606,
+      "min_price_per_1000": 11.2608,
       "p25_price_per_1000": 69.95,
       "median_price_per_1000": 110.44,
       "p75_price_per_1000": 147.603,
-      "max_price_per_1000": 362.92682928,
+      "max_price_per_1000": 362.6932902,
       "panels_sampled": 8,
       "url": "https://panelcompare.com/services/behance/followers",
-      "quotable_min_price_per_1000": 11.1606,
-      "quotable_max_price_per_1000": 362.92682928,
+      "quotable_min_price_per_1000": 11.2608,
+      "quotable_max_price_per_1000": 362.6932902,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "clubhouse",
@@ -3222,16 +3222,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.418,
-      "p25_price_per_1000": 5.275,
-      "median_price_per_1000": 8.9725,
-      "p75_price_per_1000": 13.6605,
+      "p25_price_per_1000": 5.271355,
+      "median_price_per_1000": 8.7505,
+      "p75_price_per_1000": 13.7416,
       "max_price_per_1000": 49.024,
       "panels_sampled": 25,
       "url": "https://panelcompare.com/services/clubhouse/followers",
       "quotable_min_price_per_1000": 1.6948,
       "quotable_max_price_per_1000": 49.024,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "clubhouse",
@@ -3244,14 +3244,14 @@
       "min_price_per_1000": 3.6,
       "p25_price_per_1000": 19.3775,
       "median_price_per_1000": 46.1173,
-      "p75_price_per_1000": 302.062825,
-      "max_price_per_1000": 2268.0021,
+      "p75_price_per_1000": 302.06265,
+      "max_price_per_1000": 2268.0009,
       "panels_sampled": 20,
       "url": "https://panelcompare.com/services/clubhouse/room-visitors",
       "quotable_min_price_per_1000": 9,
       "quotable_max_price_per_1000": 414,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "tumblr",
@@ -3271,7 +3271,7 @@
       "quotable_min_price_per_1000": 37.23,
       "quotable_max_price_per_1000": 311.7426,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "onlyfans",
@@ -3291,7 +3291,7 @@
       "quotable_min_price_per_1000": null,
       "quotable_max_price_per_1000": null,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "onlyfans",
@@ -3311,7 +3311,7 @@
       "quotable_min_price_per_1000": 34.398,
       "quotable_max_price_per_1000": 2201.472,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reviews",
@@ -3322,16 +3322,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 1.65,
-      "p25_price_per_1000": 3166.08,
+      "p25_price_per_1000": 3171.006375,
       "median_price_per_1000": 4050,
       "p75_price_per_1000": 5265,
       "max_price_per_1000": 30000,
       "panels_sampled": 33,
       "url": "https://panelcompare.com/services/reviews/trustpilot-reviews",
-      "quotable_min_price_per_1000": 452.4752,
+      "quotable_min_price_per_1000": 450.5132,
       "quotable_max_price_per_1000": 30000,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "reviews",
@@ -3351,7 +3351,7 @@
       "quotable_min_price_per_1000": 155,
       "quotable_max_price_per_1000": 3600,
       "comparable": false,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "app-stores",
@@ -3362,16 +3362,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 31.9602,
-      "p25_price_per_1000": 141.075,
-      "median_price_per_1000": 276.378,
-      "p75_price_per_1000": 450,
+      "p25_price_per_1000": 137.06,
+      "median_price_per_1000": 260,
+      "p75_price_per_1000": 448.25,
       "max_price_per_1000": 11204.7,
-      "panels_sampled": 29,
+      "panels_sampled": 30,
       "url": "https://panelcompare.com/services/app-stores/installs",
       "quotable_min_price_per_1000": 31.9602,
       "quotable_max_price_per_1000": 1260,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "website-traffic",
@@ -3384,14 +3384,14 @@
       "min_price_per_1000": 0.0108,
       "p25_price_per_1000": 0.345,
       "median_price_per_1000": 0.875,
-      "p75_price_per_1000": 2.1888,
+      "p75_price_per_1000": 2.14,
       "max_price_per_1000": 3187.5,
-      "panels_sampled": 63,
+      "panels_sampled": 65,
       "url": "https://panelcompare.com/services/website-traffic/worldwide-traffic",
       "quotable_min_price_per_1000": 0.1,
       "quotable_max_price_per_1000": 8.37,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "website-traffic",
@@ -3402,16 +3402,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.03,
-      "p25_price_per_1000": 0.4209,
+      "p25_price_per_1000": 0.4375,
       "median_price_per_1000": 0.99,
       "p75_price_per_1000": 1.355001,
       "max_price_per_1000": 6840,
-      "panels_sampled": 38,
+      "panels_sampled": 39,
       "url": "https://panelcompare.com/services/website-traffic/geo-targeted-traffic",
       "quotable_min_price_per_1000": 0.175,
       "quotable_max_price_per_1000": 6.15,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "website-traffic",
@@ -3425,13 +3425,13 @@
       "p25_price_per_1000": 0.3605,
       "median_price_per_1000": 0.4375,
       "p75_price_per_1000": 0.7,
-      "max_price_per_1000": 26.63,
+      "max_price_per_1000": 3.9902,
       "panels_sampled": 50,
       "url": "https://panelcompare.com/services/website-traffic/referral-traffic",
       "quotable_min_price_per_1000": 0.075001,
-      "quotable_max_price_per_1000": 3.991,
+      "quotable_max_price_per_1000": 3.9902,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "website-traffic",
@@ -3444,14 +3444,14 @@
       "min_price_per_1000": 0.149,
       "p25_price_per_1000": 0.5,
       "median_price_per_1000": 0.69,
-      "p75_price_per_1000": 2.07,
+      "p75_price_per_1000": 2,
       "max_price_per_1000": 8000,
-      "panels_sampled": 49,
+      "panels_sampled": 51,
       "url": "https://panelcompare.com/services/website-traffic/search-traffic",
       "quotable_min_price_per_1000": 0.149,
       "quotable_max_price_per_1000": 6.65,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "website-traffic",
@@ -3464,14 +3464,14 @@
       "min_price_per_1000": 0.1582,
       "p25_price_per_1000": 0.28,
       "median_price_per_1000": 0.3606,
-      "p75_price_per_1000": 0.516975,
+      "p75_price_per_1000": 0.5,
       "max_price_per_1000": 3.2,
-      "panels_sampled": 27,
+      "panels_sampled": 28,
       "url": "https://panelcompare.com/services/website-traffic/direct-traffic",
       "quotable_min_price_per_1000": 0.1582,
       "quotable_max_price_per_1000": 3.2,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "website-traffic",
@@ -3482,16 +3482,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 2.8125,
-      "p25_price_per_1000": 4.68125,
-      "median_price_per_1000": 5.7375,
-      "p75_price_per_1000": 7.3149999999999995,
-      "max_price_per_1000": 8.4,
-      "panels_sampled": 4,
+      "p25_price_per_1000": 5.0375,
+      "median_price_per_1000": 6.3,
+      "p75_price_per_1000": 8.07,
+      "max_price_per_1000": 10.5,
+      "panels_sampled": 5,
       "url": "https://panelcompare.com/services/website-traffic/residential-real-traffic",
       "quotable_min_price_per_1000": 2.8125,
-      "quotable_max_price_per_1000": 8.4,
+      "quotable_max_price_per_1000": 10.5,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     },
     {
       "platform_slug": "website-traffic",
@@ -3502,16 +3502,16 @@
       "day": "2026-12-16",
       "currency": "USD",
       "min_price_per_1000": 0.375,
-      "p25_price_per_1000": 0.542042,
-      "median_price_per_1000": 0.780083,
-      "p75_price_per_1000": 1.28,
-      "max_price_per_1000": 2.7217,
-      "panels_sampled": 6,
+      "p25_price_per_1000": 0.53,
+      "median_price_per_1000": 0.543007,
+      "p75_price_per_1000": 1,
+      "max_price_per_1000": 2.7212,
+      "panels_sampled": 7,
       "url": "https://panelcompare.com/services/website-traffic/ai-referrer-traffic",
       "quotable_min_price_per_1000": 0.375,
-      "quotable_max_price_per_1000": 2.7217,
+      "quotable_max_price_per_1000": 2.7212,
       "comparable": true,
-      "computed_at": "2026-12-16T07:05:18.000Z"
+      "computed_at": "2026-12-16T22:05:46.000Z"
     }
   ]
 }
