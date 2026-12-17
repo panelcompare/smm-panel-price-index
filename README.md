@@ -69,6 +69,8 @@ them; the min and max are not.
 
 ## Related
 
+- [World census of SMM panels](https://github.com/panelcompare/smm-panel-census): 3,819 live panels by country, software and price level
+- [SMM panel API clients](https://github.com/panelcompare/smm-panel-api): Python, Node.js and PHP, with a mock server
 - [What fake followers, likes and views cost](https://panelcompare.com/research/fake-engagement-prices): a study of asking prices across these catalogues, with method, limits, CSV and JSON. Recomputed daily, one reading kept per month.
 - [For panel owners](https://panelcompare.com/for-panels): a free listing puts a panel's prices in this index. [How to get customers for an SMM panel](https://panelcompare.com/guides/how-to-get-customers-for-an-smm-panel) covers the other channels.
 
