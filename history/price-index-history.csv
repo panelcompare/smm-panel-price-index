@@ -15522,3 +15522,4 @@ day,platform_slug,service_slug,service,min_price_per_1000,median_price_per_1000,
 2026-12-19,youtube,subscribers,YouTube Subscribers,0.0001,25.09825,21646.1908,2.5226,228,111
 2026-12-19,youtube,views,YouTube Views,0.03,2.41,15675,0.242,24,111
 2026-12-19,youtube,watch-hours,YouTube Watch Hours,0.32,26.19125,896,2.6409,241.8,86
+2026-12-20,instagram,followers,Instagram Followers,0.0001,3.705,100000,0.3705,37.05,120
