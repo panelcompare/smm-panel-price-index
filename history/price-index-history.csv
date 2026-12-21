@@ -15523,3 +15523,174 @@ day,platform_slug,service_slug,service,min_price_per_1000,median_price_per_1000,
 2026-12-19,youtube,views,YouTube Views,0.03,2.41,15675,0.242,24,111
 2026-12-19,youtube,watch-hours,YouTube Watch Hours,0.32,26.19125,896,2.6409,241.8,86
 2026-12-20,instagram,followers,Instagram Followers,0.0001,3.705,100000,0.3705,37.05,120
+2026-12-21,app-stores,installs,App Stores (Google Play / App Store) App Installs,31.9602,257.27035,11204.7,31.9602,1260,29
+2026-12-21,apple-music,plays,Apple Music Plays / Streams,3.9986,8.7325,63.97664,3.9986,63.97664,35
+2026-12-21,audiomack,followers,Audiomack Followers,0.2766,1.5315,40.8135,0.2766,15.133,42
+2026-12-21,audiomack,plays,Audiomack Plays / Streams,0.02,6.5,33.8,0.65,33.8,41
+2026-12-21,behance,appreciations,Behance Appreciations (Likes),2.5,4.95,11.8135,2.5,11.8135,3
+2026-12-21,behance,followers,Behance Followers,11.2267,114.0424,361.74806004,59.3277,361.74806004,8
+2026-12-21,bigo,live-viewers,Bigo Live Live Viewers,0.0735,2.73,386.9573,0.3419,25.8568,6
+2026-12-21,clubhouse,followers,Clubhouse Followers,0.418,8.825,49.024,1.6948,49.024,28
+2026-12-21,clubhouse,room-visitors,Clubhouse Room Visitors,3.6,71.08,2268.0002,9,699.6,19
+2026-12-21,deezer,followers,Deezer Followers / Likes,0.4,0.95625,3.75,0.4,3.75,31
+2026-12-21,deezer,plays,Deezer Plays,0.52,6.892545,13.5,1.998,13.5,6
+2026-12-21,discord,boosts,Discord Server Boosts,1.0339,9.2762,76.4952,,,5
+2026-12-21,discord,members-offline,Discord Server Members (offline),1.045,6.605700000000001,175.5,1.045,65.4,61
+2026-12-21,discord,members-online,Discord Server Members (online / real),2.75,3.9776,9.58,2.75,9.58,6
+2026-12-21,discord,reactions,Discord Message Reactions / Emoji,2.1717,4.62,21.159,2.1717,21.159,24
+2026-12-21,facebook,comments,Facebook Comments,0.088,13.93405,1891.89,1.3937,138.51,96
+2026-12-21,facebook,event-interested,Facebook Event Interested / Going,1.1,7.7517,292.5,1.1,69.12,40
+2026-12-21,facebook,group-members,Facebook Group Members,0.1169,0.7,1000,0.1169,6.882,89
+2026-12-21,facebook,live-views,Facebook Live Views,0.035,6.468,13200,0.6468,64.56,79
+2026-12-21,facebook,page-followers,Facebook Page / Profile Followers,0.065,0.3699,130000,0.065,3.68,104
+2026-12-21,facebook,page-likes,Facebook Page Likes,0.160726,9.67,14250,0.969,96,71
+2026-12-21,facebook,post-likes,Facebook Post Likes,0.04,2.2144,9500,0.221824,22.1433,96
+2026-12-21,facebook,reactions,Facebook Reactions,0.008,0.461696,1235,0.0609,4.56,95
+2026-12-21,facebook,shares,Facebook Post Shares,0.0354,1.807355,307.2,0.1864,18.0529,85
+2026-12-21,facebook,video-views,Facebook Video Views,0.005,0.208,292.3068,0.0208,2.08,100
+2026-12-21,github,comments,GitHub Issue / PR Comments,18.62,74.52,288.81498342,18.62,288.81498342,15
+2026-12-21,github,followers,GitHub Profile Followers,4.5,30,639.4722,4.5,235,29
+2026-12-21,github,stars,GitHub Stars / Watch / Forks,4.5,57.1326,337.176,6.336,337.176,22
+2026-12-21,instagram,channel-members,Instagram Broadcast Channel Members,0.16,0.7581,170.72,0.16,7.24,55
+2026-12-21,instagram,comments,Instagram Comments,0.0403,14.135,6500,1.42,140.672,113
+2026-12-21,instagram,followers,Instagram Followers,0.0002,3.8429200000000003,100000,0.3844,38.4,116
+2026-12-21,instagram,impressions,Instagram Impressions,0.0016,0.1,70.4,0.01,1,84
+2026-12-21,instagram,likes,Instagram Likes,0.001,0.547965,384000,0.054912,5.46875,118
+2026-12-21,instagram,live-views,Instagram Live Views,0.4161,24.731650000000002,2406.7915281,2.48595,226.2,46
+2026-12-21,instagram,mentions,Instagram Mentions,0.2106,5.415,5430.28,0.7182,51.3497,31
+2026-12-21,instagram,profile-visits,Instagram Profile Visits,0.00704638,0.162661,1850,0.0184,1.54,69
+2026-12-21,instagram,reach,Instagram Reach,0.055,0.2,6,0.055,1.2,19
+2026-12-21,instagram,reels-views,Instagram Reels Views,0.00204922,13.4523,500,5,132.9842,23
+2026-12-21,instagram,saves,Instagram Saves,0.0022,0.128064,535.20042012,0.0130123,1.23,88
+2026-12-21,instagram,shares,Instagram Shares,0.0004,0.08879999999999999,904.6653,0.0089,0.886524,89
+2026-12-21,instagram,story-views,Instagram Story Views,0.0021,0.8353600000000001,483.63,0.084,8.3078,90
+2026-12-21,instagram,views,Instagram Video Views,0.0001,0.0125,661.381,0.00128,0.125,113
+2026-12-21,kick,followers,Kick Followers,0.076,1.35,228.1475,0.1367,13.5,61
+2026-12-21,kick,live-viewers,Kick Live Viewers,0.0043,2,94330.78,0.2,20,72
+2026-12-21,kick,views,Kick VOD / Clip Views,0.009,0.10115,24.9378,0.0169883,1,29
+2026-12-21,likee,followers,Likee Followers,3.08,12.9305,50.7,3.08,50.7,24
+2026-12-21,likee,likes,Likee Likes / Shares,1.05,6.279999999999999,30.9512,1.05,30.9512,25
+2026-12-21,likee,views,Likee Views,0.334,5.688750000000001,25.147,0.65,25.147,26
+2026-12-21,line,official-account-followers,LINE Official Account / VOOM Followers,12.5,57,475,12.5,475,31
+2026-12-21,line,openchat-members,LINE OpenChat Group Members,114,172.8,478.415,114,478.415,9
+2026-12-21,linkedin,comments,LinkedIn Comments,0.3644,35,2972.94,4.5,330,64
+2026-12-21,linkedin,company-followers,LinkedIn Company Page Followers,0.5557,18.98,38140.6,3.8,180,80
+2026-12-21,linkedin,connections,LinkedIn Connections,8.1,52.502300000000005,384,8.1,384,62
+2026-12-21,linkedin,endorsements,LinkedIn Skill Endorsements,15.7383,156.75,35100,15.7383,660,35
+2026-12-21,linkedin,group-members,LinkedIn Group Members / Newsletter Subscribers,11.319,67.275,330,11.319,330,39
+2026-12-21,linkedin,post-likes,LinkedIn Post Reactions,3.6,19.76,180,3.6,180,74
+2026-12-21,linkedin,profile-followers,LinkedIn Profile Followers,4.9896,19.5,150,4.9896,150,53
+2026-12-21,linkedin,shares,LinkedIn Shares / Reposts,0.145,2.2272,252,0.2304,18.62,56
+2026-12-21,medium,claps,Medium Claps,3.125,11.55,69.3011,3.125,69.3011,21
+2026-12-21,medium,followers,Medium Followers,5,19.6,162.957,5,162.957,27
+2026-12-21,mixcloud,plays,Mixcloud Plays,0.55,1.27,4.5,0.55,4.5,17
+2026-12-21,onlyfans,comments,OnlyFans Custom Comments,38.07,64.6,96.9,38.07,96.9,5
+2026-12-21,onlyfans,subscribers,OnlyFans Subscribers / Likes (packages),18,26,37.5,,,2
+2026-12-21,pinterest,board-followers,Pinterest Board Followers,2,15.125,106.576,2,106.576,11
+2026-12-21,pinterest,comments,Pinterest Comments,4.65,38.5137,324.24,4.65,324.24,31
+2026-12-21,pinterest,followers,Pinterest Followers,10.38,11.833200000000001,13.2864,10.38,13.2864,2
+2026-12-21,pinterest,likes,Pinterest Pin Reactions,0.9135,6.27,144.6,0.9135,61.175,52
+2026-12-21,pinterest,saves,Pinterest Saves,1.0395,9.24,105.02363034,1.0395,66.725,45
+2026-12-21,pinterest,video-views,Pinterest Video Pin Views,1.07,3.855,21.6,1.07,21.6,19
+2026-12-21,quora,answer-views,Quora Answer Views,0.168,0.6,10828.1274,0.168,6,39
+2026-12-21,quora,followers,Quora Followers / Question Follows,1.57,9,195,1.57,84.71,38
+2026-12-21,quora,upvotes,Quora Answer Upvotes,1.57,8.55935,163,1.57,36.1,28
+2026-12-21,reddit,comments,Reddit Comments,0.11,50.292500000000004,427.5,5.225,427.5,30
+2026-12-21,reddit,downvotes,Reddit Downvotes,10.45,26.6,135,10.45,135,20
+2026-12-21,reddit,followers,Reddit Profile Followers,0.8,10.97,276.125,1.12,108.81,44
+2026-12-21,reddit,subscribers,Reddit Subreddit Members,0.8,7.585,434.6811366,0.8,67.5,44
+2026-12-21,reddit,upvotes,Reddit Post / Comment Upvotes,3.5,21,478.8,3.5,200,44
+2026-12-21,reddit,views,Reddit Post Views,0.04,0.225,2.56,0.04,2.0888,28
+2026-12-21,reviews,google-reviews,Business Reviews (Trustpilot / Google / TripAdvisor) Google Business / Maps Reviews,155,1200.6225,2000,155,2000,5
+2026-12-21,reviews,trustpilot-reviews,Business Reviews (Trustpilot / Google / TripAdvisor) Trustpilot Reviews,325.51,5000,30000,596.8642,30000,27
+2026-12-21,roblox,followers,Roblox Followers,0.596,2.29,8.4997,0.596,8.4997,19
+2026-12-21,rumble,likes,Rumble Likes,2.5,15.4125,48,2.5,48,15
+2026-12-21,rumble,live-viewers,Rumble Live Viewers,0.76,5.58,561.9782,0.76,47.6447,13
+2026-12-21,rumble,views,Rumble Video Views,0.5472,1.5457450000000001,5.625,0.5472,5.625,31
+2026-12-21,shazam,plays,Shazam Shazams / Plays,1,5,22.5,1,22.5,24
+2026-12-21,snapchat,followers,Snapchat Followers,4,36.84,178.8,4,178.8,62
+2026-12-21,snapchat,spotlight-views,Snapchat Spotlight Views,2.63,7,700.98,2.63,69.16,24
+2026-12-21,snapchat,story-views,Snapchat Story Views,1.0752,7.597405,590.28,1.0752,71.9083,29
+2026-12-21,soundcloud,comments,SoundCloud Comments,4.35,42.8494,405,4.35,405,40
+2026-12-21,soundcloud,downloads,SoundCloud Downloads,0.6,0.8,3.78,0.6,3.78,3
+2026-12-21,soundcloud,followers,SoundCloud Followers,0.95,15.51685,287.78,2.7,152.1,49
+2026-12-21,soundcloud,likes,SoundCloud Likes,1,13.7,105,1.5,105,47
+2026-12-21,soundcloud,plays,SoundCloud Plays,0.01,2.34,215.8819068,0.25,23.04,53
+2026-12-21,soundcloud,reposts,SoundCloud Reposts,0.987,15.74695,119.98,2.4,119.98,42
+2026-12-21,spotify,album-plays,Spotify Album Plays,0.19,0.9926,3.192,0.19,3.192,38
+2026-12-21,spotify,followers,Spotify Followers,0.0984,0.46592,708.89,0.0984,4.6488,70
+2026-12-21,spotify,monthly-listeners,Spotify Monthly Listeners,0.37,1.7,13.3476,0.37,13.3476,61
+2026-12-21,spotify,playlist-followers,Spotify Playlist Followers,0.23,1.08,57.7524,0.23,6,25
+2026-12-21,spotify,playlist-plays,Spotify Playlist Plays,0.1152,1,60,0.1152,7.13,46
+2026-12-21,spotify,plays,Spotify Plays,0.09,0.9667,2040,0.1,8.6604,69
+2026-12-21,spotify,podcast-plays,Spotify Podcast / Episode Plays,0.2917,0.48,7,0.2917,4,21
+2026-12-21,spotify,saves,Spotify Saves,0.095,0.8544,353.588,0.095,6.875,49
+2026-12-21,steam,comments,Steam Profile Comments / Rep,2.235,20.0486,20.0486,2.235,20.0486,3
+2026-12-21,steam,likes-favorites,Steam Likes / Favourites,1.49,2.2416,37.92519984,1.49,20.0486,6
+2026-12-21,telegram,bot-starts,Telegram Bot Starts / Subscribers,0.0001,2.0539,171.06,0.2058,20.4848,86
+2026-12-21,telegram,channel-members,Telegram Channel Members,0.0063,1,9500,0.1,10,105
+2026-12-21,telegram,comments,Telegram Post Comments,0.065,3.98,1275,0.6,39.1216,63
+2026-12-21,telegram,group-members,Telegram Group Members,0.014,0.72774,232.592,0.0768,7.2,61
+2026-12-21,telegram,post-views,Telegram Post Views,0.0004,0.19,399.36,0.019,1.8837,101
+2026-12-21,telegram,premium-members,Telegram Premium Members,0.0002,8.4,122200,0.8453,83.6158,101
+2026-12-21,telegram,premium-stars,Telegram Telegram Stars,0.06,23.985,177964.5353,3.26,160,41
+2026-12-21,telegram,reactions-negative,Telegram Reactions (negative / dislike),0.0027,0.06,67.2,0.0062,0.6,75
+2026-12-21,telegram,reactions-positive,Telegram Reactions (positive),0.0027,0.019,1704.83,0.0027,0.19,93
+2026-12-21,telegram,shares-forwards,Telegram Post Shares / Forwards,0.0071,0.24,41.3957,0.025,2.2885,57
+2026-12-21,telegram,story-views,Telegram Story Views,0.0003,0.19,1704.83,0.02,1.8,85
+2026-12-21,telegram,votes,Telegram Poll Votes,0.0898,0.39,141.826,0.0898,1.2637,43
+2026-12-21,threads,comments,Threads Replies,0.266,15.43245,2504.83,3.51,154,58
+2026-12-21,threads,followers,Threads Followers,0.42,5.8891,127.42867146,0.59,58.367,67
+2026-12-21,threads,likes,Threads Likes,0.42,4.84,90.58100631,0.57344,48,66
+2026-12-21,threads,reposts,Threads Reposts / Reshares,1.48,10,95.823,1.48,95.823,27
+2026-12-21,threads,views,Threads Views,0.5,3.96,17.3275,0.5,17.3275,20
+2026-12-21,tiktok,comments,TikTok Comments,0.001,4.1348,1500,0.4135,41.3239,105
+2026-12-21,tiktok,favorites,TikTok Favourites,0.16,4.47045,361.74806004,0.4712,41.74,16
+2026-12-21,tiktok,followers,TikTok Followers,0.03,2.6,20830.2,0.26,25.9,115
+2026-12-21,tiktok,likes,TikTok Likes,0.002,0.66144,9500,0.0669,6.555,116
+2026-12-21,tiktok,live-likes,TikTok Live Likes,0.0082,0.0348,138.0432,0.0082,0.3456,38
+2026-12-21,tiktok,live-views,TikTok Live Views,0.02,11.2,7200,1.125,110,85
+2026-12-21,tiktok,saves,TikTok Saves,0.0001,0.068785,331.8454986,0.007,0.64,85
+2026-12-21,tiktok,shares,TikTok Shares,0.012,0.153088,1000,0.0156,1.5,97
+2026-12-21,tiktok,views,TikTok Views,0.001,0.079459,1000,0.008,0.7875,112
+2026-12-21,tumblr,content-sharing,Tumblr Reblogs / Content Sharing,37.23,62.6176,311.7426,37.23,311.7426,6
+2026-12-21,twitch,channel-views,Twitch Channel Views,0.04,3.39,1350,0.383863,32.009,46
+2026-12-21,twitch,clip-views,Twitch Clip / Video Views,0.0081,0.4214,32.76,0.0440399,3.54,46
+2026-12-21,twitch,followers,Twitch Followers,0.025,0.26078,188.685,0.0275,2.6,84
+2026-12-21,twitch,live-viewers-1h,Twitch Live Viewers (1 hour),0.66,3.7094,252.4121,0.66,32.27,44
+2026-12-21,twitter,bookmarks,X (Twitter) Bookmarks,0.01,44.2463,109.44,4.5401,109.44,34
+2026-12-21,twitter,comments,X (Twitter) Replies,0.0905221,44.56,9346.6799,4.55,438.773,82
+2026-12-21,twitter,community-members,X (Twitter) Community Members,3.6,13.14704469,124,3.6,124,14
+2026-12-21,twitter,followers,X (Twitter) Followers,0.005,11.57,7000,1.15785,115.6,100
+2026-12-21,twitter,likes,X (Twitter) Likes,0.036096,4.25,5062.7848,0.44,42,98
+2026-12-21,twitter,poll-votes,X (Twitter) Poll Votes,0.095,2.96,75,0.3,28.4815,42
+2026-12-21,twitter,profile-clicks,X (Twitter) Profile / Detail / Hashtag Clicks,0.002,0.05,115.92,0.005,0.5,57
+2026-12-21,twitter,retweets,X (Twitter) Reposts,0.0305,10.0249,5197.76,1.02865,100,96
+2026-12-21,twitter,space-listeners,X (Twitter) Spaces Listeners,0.0702,1.19045,2877.42,0.12,11.52,45
+2026-12-21,twitter,views,X (Twitter) Views,0.0004,0.03072,97.5,0.0031,0.3072,98
+2026-12-21,vimeo,followers,Vimeo Followers / Likes,3.6,17.225,37.5,3.6,37.5,21
+2026-12-21,vimeo,views,Vimeo Views,0.3,0.9524999999999999,108,0.3,3.888,25
+2026-12-21,vk,followers,VK (VKontakte) Followers / Subscribers,0.456,2.7138850000000003,280.969,0.456,26.07,46
+2026-12-21,vk,likes,VK (VKontakte) Likes,0.22,1.172925,269.82,0.22,10,35
+2026-12-21,vk,views,VK (VKontakte) Post / Video Views,0.001,0.09988055000000001,429.934,0.01,0.986767,43
+2026-12-21,website-traffic,ai-referrer-traffic,Website Traffic AI-Referrer Traffic (ChatGPT / Perplexity / Gemini / Claude / Grok),0.4864,0.536758,2.7209,0.4864,2.7209,5
+2026-12-21,website-traffic,direct-traffic,Website Traffic Direct / No-referrer Traffic,0.175,0.3606,3.2,0.175,3.2,25
+2026-12-21,website-traffic,geo-targeted-traffic,Website Traffic Geo-Targeted Traffic,0.03,0.99,6840,0.175,6.15,36
+2026-12-21,website-traffic,referral-traffic,Website Traffic Referral / Social Traffic,0.09,0.4375,57.61,0.09,3.991,47
+2026-12-21,website-traffic,residential-real-traffic,Website Traffic Residential / Real-visitor Traffic,2.8125,6.3,10.5,2.8125,10.5,5
+2026-12-21,website-traffic,search-traffic,Website Traffic Search / Keyword Traffic,0.149,0.705,8000,0.149,6.65,49
+2026-12-21,website-traffic,worldwide-traffic,Website Traffic Worldwide Traffic,0.021,0.47395,3187.5,0.05,4.6532,61
+2026-12-21,whatsapp,channel-followers,WhatsApp Channels Channel Followers / Members,0.2,3.82,90,0.386758,36.2424,76
+2026-12-21,whatsapp,channel-reactions,WhatsApp Channels Channel Post Reactions,0.0184,1.29852,441.0015,0.357839,12.15,66
+2026-12-21,youtube,comments,YouTube Comments,0.041,4.9953,4497,0.4998,49.92,108
+2026-12-21,youtube,dislikes,YouTube Dislikes,0.12,2.415,36.4,0.25,21.85,22
+2026-12-21,youtube,likes,YouTube Likes,0.0524,1.33533,14250,0.14,13.34,108
+2026-12-21,youtube,live-stream-views,YouTube Live Stream Viewers,0.033,2.709,196212.24,0.276,26.9753,88
+2026-12-21,youtube,playlist-views,YouTube Playlist Views,1.18,8.25,153.6,1.18,19.3141,4
+2026-12-21,youtube,premiere-views,YouTube Premiere Views,0.13,2.3184,13.9104,0.26,13.9104,22
+2026-12-21,youtube,shares,YouTube Shares,0.142,1.67,145.173,0.1938,16.15,65
+2026-12-21,youtube,shorts-likes,YouTube Shorts Likes,0.4,2.0736,34.778671,0.4,19.8,37
+2026-12-21,youtube,shorts-views,YouTube Shorts Views,0.1568,2.97,464.74,0.2985,16.8,75
+2026-12-21,youtube,subscribers,YouTube Subscribers,0.0001,26,21646.1908,2.64,228,109
+2026-12-21,youtube,views,YouTube Views,0.03,2.844,3366.8,0.285,28.3525,109
+2026-12-21,youtube,watch-hours,YouTube Watch Hours,0.35,27.086,896,2.74,241.8,83
