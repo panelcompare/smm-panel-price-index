@@ -1,35 +1,35 @@
 slug,name,services,offerings,panels_selling,cheapest_per_1000,url
-instagram,Instagram,15,74144,132,0.0016,https://panelcompare.com/services/instagram
-tiktok,TikTok,9,53872,128,0.006996,https://panelcompare.com/services/tiktok
-youtube,YouTube,12,51856,125,0.14,https://panelcompare.com/services/youtube
-facebook,Facebook,10,45530,119,0.022,https://panelcompare.com/services/facebook
-twitter,X (Twitter),10,16209,119,0.003,https://panelcompare.com/services/twitter
-telegram,Telegram,12,52292,126,0.0026,https://panelcompare.com/services/telegram
-spotify,Spotify,8,18070,83,0.095,https://panelcompare.com/services/spotify
-twitch,Twitch,6,1603,96,0.0275,https://panelcompare.com/services/twitch
-linkedin,LinkedIn,8,2564,93,0.2304,https://panelcompare.com/services/linkedin
-threads,Threads,5,1361,76,0.5,https://panelcompare.com/services/threads
-snapchat,Snapchat,3,1377,73,1.0752,https://panelcompare.com/services/snapchat
-pinterest,Pinterest,6,555,61,0.9135,https://panelcompare.com/services/pinterest
-soundcloud,SoundCloud,6,1168,64,0.25,https://panelcompare.com/services/soundcloud
-discord,Discord,4,391,67,1.045,https://panelcompare.com/services/discord
-reddit,Reddit,6,879,61,0.04,https://panelcompare.com/services/reddit
-kick,Kick,4,3864,83,0.0104,https://panelcompare.com/services/kick
-rumble,Rumble,4,677,36,0.5472,https://panelcompare.com/services/rumble
+instagram,Instagram,15,73928,131,0.0016,https://panelcompare.com/services/instagram
+tiktok,TikTok,9,53864,127,0.007,https://panelcompare.com/services/tiktok
+youtube,YouTube,12,51597,124,0.14,https://panelcompare.com/services/youtube
+facebook,Facebook,10,45335,118,0.022,https://panelcompare.com/services/facebook
+twitter,X (Twitter),10,16096,118,0.003,https://panelcompare.com/services/twitter
+telegram,Telegram,12,51772,123,0.0026,https://panelcompare.com/services/telegram
+spotify,Spotify,8,18073,82,0.095,https://panelcompare.com/services/spotify
+twitch,Twitch,6,1622,95,0.02778,https://panelcompare.com/services/twitch
+linkedin,LinkedIn,8,2544,91,0.2304,https://panelcompare.com/services/linkedin
+threads,Threads,5,1359,76,0.5,https://panelcompare.com/services/threads
+snapchat,Snapchat,3,1378,74,1.0752,https://panelcompare.com/services/snapchat
+pinterest,Pinterest,6,550,60,0.9135,https://panelcompare.com/services/pinterest
+soundcloud,SoundCloud,6,1152,62,0.25,https://panelcompare.com/services/soundcloud
+discord,Discord,4,394,67,1.045,https://panelcompare.com/services/discord
+reddit,Reddit,6,874,61,0.04,https://panelcompare.com/services/reddit
+kick,Kick,4,3851,82,0.0104,https://panelcompare.com/services/kick
+rumble,Rumble,4,682,37,0.5472,https://panelcompare.com/services/rumble
 shazam,Shazam,1,85,24,1,https://panelcompare.com/services/shazam
 apple-music,Apple Music,1,93,37,3.9986,https://panelcompare.com/services/apple-music
-deezer,Deezer,2,199,34,0.4,https://panelcompare.com/services/deezer
+deezer,Deezer,2,194,33,0.4,https://panelcompare.com/services/deezer
 tidal,Tidal / Napster,1,0,0,4.725,https://panelcompare.com/services/tidal
-audiomack,Audiomack,2,780,48,0.2766,https://panelcompare.com/services/audiomack
+audiomack,Audiomack,2,765,48,0.2766,https://panelcompare.com/services/audiomack
 mixcloud,Mixcloud,2,20,18,0.55,https://panelcompare.com/services/mixcloud
 vimeo,Vimeo,2,100,29,0.3,https://panelcompare.com/services/vimeo
-vk,VK (VKontakte),3,800,56,0.0082,https://panelcompare.com/services/vk
-whatsapp,WhatsApp Channels,2,3427,89,0.359387,https://panelcompare.com/services/whatsapp
-quora,Quora,3,362,49,0.168,https://panelcompare.com/services/quora
-medium,Medium,2,97,32,3.125,https://panelcompare.com/services/medium
-github,GitHub,3,171,34,4.5,https://panelcompare.com/services/github
+vk,VK (VKontakte),3,798,55,0.0082,https://panelcompare.com/services/vk
+whatsapp,WhatsApp Channels,2,3434,87,0.359719,https://panelcompare.com/services/whatsapp
+quora,Quora,3,368,48,0.168,https://panelcompare.com/services/quora
+medium,Medium,2,96,32,3.125,https://panelcompare.com/services/medium
+github,GitHub,3,170,34,4.5,https://panelcompare.com/services/github
 line,LINE,2,141,34,12.5,https://panelcompare.com/services/line
-likee,Likee,3,188,34,0.484752,https://panelcompare.com/services/likee
+likee,Likee,3,188,34,0.484537,https://panelcompare.com/services/likee
 bigo,Bigo Live,1,55,8,,https://panelcompare.com/services/bigo
 steam,Steam,2,30,6,1.49,https://panelcompare.com/services/steam
 roblox,Roblox,1,97,21,0.596,https://panelcompare.com/services/roblox
@@ -40,5 +40,5 @@ tumblr,Tumblr,1,27,6,37.23,https://panelcompare.com/services/tumblr
 onlyfans,OnlyFans,2,11,5,38.07,https://panelcompare.com/services/onlyfans
 adult-tube,Adult Tube Sites,1,0,0,,https://panelcompare.com/services/adult-tube
 reviews,Business Reviews (Trustpilot / Google / TripAdvisor),3,354,30,,https://panelcompare.com/services/reviews
-app-stores,App Stores (Google Play / App Store),2,129,31,31.9602,https://panelcompare.com/services/app-stores
-website-traffic,Website Traffic,7,18054,76,0.05,https://panelcompare.com/services/website-traffic
+app-stores,App Stores (Google Play / App Store),2,142,31,31.9602,https://panelcompare.com/services/app-stores
+website-traffic,Website Traffic,7,17872,74,0.05,https://panelcompare.com/services/website-traffic
