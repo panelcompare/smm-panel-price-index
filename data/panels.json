@@ -14,13 +14,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 5850,
+      "serviceCount": 5825,
       "categoryCount": 18,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 462
+      "avgResponseMs": 458
     },
     "features": {
       "api": true,
@@ -76,13 +76,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 502,
+      "serviceCount": 501,
       "categoryCount": 7,
       "cheapestPer1000": 0.0083
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 339
+      "avgResponseMs": 337
     },
     "features": {
       "api": true,
@@ -129,13 +129,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 349,
-      "categoryCount": 11,
+      "serviceCount": 358,
+      "categoryCount": 12,
       "cheapestPer1000": 0.0019
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 665
+      "avgResponseMs": 658
     },
     "features": {
       "api": true,
@@ -164,7 +164,8 @@
       "linkedin",
       "threads",
       "twitch",
-      "kick"
+      "kick",
+      "discord"
     ],
     "languages": [],
     "listedSince": "2026-10-30T19:42:35.000Z"
@@ -184,13 +185,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1130,
+      "serviceCount": 1139,
       "categoryCount": 11,
       "cheapestPer1000": 0.0027
     },
     "reliability": {
-      "uptimePct30d": 99.5,
-      "avgResponseMs": 415
+      "uptimePct30d": 99.52,
+      "avgResponseMs": 416
     },
     "features": {
       "api": true,
@@ -239,13 +240,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2956,
+      "serviceCount": 2957,
       "categoryCount": 28,
-      "cheapestPer1000": 0.002
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 490
+      "avgResponseMs": 489
     },
     "features": {
       "api": true,
@@ -316,13 +317,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2844,
+      "serviceCount": 2748,
       "categoryCount": 15,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 374
+      "avgResponseMs": 376
     },
     "features": {
       "api": true,
@@ -383,7 +384,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 328
+      "avgResponseMs": 366
     },
     "features": {
       "api": true,
@@ -424,13 +425,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 1573,
+      "serviceCount": 1571,
       "categoryCount": 28,
-      "cheapestPer1000": 0.00298614
+      "cheapestPer1000": 0.00298916
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 955
+      "avgResponseMs": 952
     },
     "features": {
       "api": true,
@@ -541,13 +542,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 1907,
+      "serviceCount": 1919,
       "categoryCount": 12,
-      "cheapestPer1000": 0.00198
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1390
+      "avgResponseMs": 1415
     },
     "features": {
       "api": true,
@@ -670,7 +671,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 2588
+      "avgResponseMs": 2567
     },
     "features": {
       "api": true,
@@ -716,7 +717,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 461
+      "avgResponseMs": 464
     },
     "features": {
       "api": true,
@@ -768,11 +769,11 @@
     "catalogue": {
       "serviceCount": 4566,
       "categoryCount": 4,
-      "cheapestPer1000": 0.104892
+      "cheapestPer1000": 0.104986
     },
     "reliability": {
-      "uptimePct30d": 99.48,
-      "avgResponseMs": 754
+      "uptimePct30d": 99.51,
+      "avgResponseMs": 775
     },
     "features": {
       "api": true,
@@ -825,7 +826,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 2483
+      "avgResponseMs": 2377
     },
     "features": {
       "api": true,
@@ -898,11 +899,11 @@
     "catalogue": {
       "serviceCount": 304,
       "categoryCount": 13,
-      "cheapestPer1000": 0.00363191
+      "cheapestPer1000": 0.00358375
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 552
+      "avgResponseMs": 551
     },
     "features": {
       "api": true,
@@ -959,7 +960,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 486
+      "avgResponseMs": 489
     },
     "features": {
       "api": true,
@@ -1006,7 +1007,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 279
+      "avgResponseMs": 282
     },
     "features": {
       "api": false,
@@ -1045,9 +1046,9 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1842,
+      "serviceCount": 1852,
       "categoryCount": 17,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
@@ -1108,13 +1109,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 8388,
+      "serviceCount": 8390,
       "categoryCount": 32,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 340
+      "avgResponseMs": 334
     },
     "features": {
       "api": true,
@@ -1186,13 +1187,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2851,
+      "serviceCount": 2837,
       "categoryCount": 20,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 437
+      "avgResponseMs": 450
     },
     "features": {
       "api": true,
@@ -1256,7 +1257,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 365
+      "avgResponseMs": 363
     },
     "features": {
       "api": true,
@@ -1311,7 +1312,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 206
+      "avgResponseMs": 207
     },
     "features": {
       "api": false,
@@ -1350,13 +1351,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 7906,
+      "serviceCount": 7895,
       "categoryCount": 32,
-      "cheapestPer1000": 0.00213295
+      "cheapestPer1000": 0.00181251
     },
     "reliability": {
-      "uptimePct30d": 95.52,
-      "avgResponseMs": 726
+      "uptimePct30d": 96.1,
+      "avgResponseMs": 699
     },
     "features": {
       "api": true,
@@ -1432,7 +1433,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 338
+      "avgResponseMs": 335
     },
     "features": {
       "api": true,
@@ -1485,7 +1486,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 375
+      "avgResponseMs": 377
     },
     "features": {
       "api": true,
@@ -1544,7 +1545,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 372
+      "avgResponseMs": 370
     },
     "features": {
       "api": true,
@@ -1609,7 +1610,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 426
+      "avgResponseMs": 407
     },
     "features": {
       "api": true,
@@ -1654,7 +1655,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 300
+      "avgResponseMs": 299
     },
     "features": {
       "api": true,
@@ -1744,7 +1745,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 644
+      "avgResponseMs": 639
     },
     "features": {
       "api": true,
@@ -1818,13 +1819,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 1163,
+      "serviceCount": 1164,
       "categoryCount": 20,
       "cheapestPer1000": 0.0021
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 424
+      "avgResponseMs": 430
     },
     "features": {
       "api": true,
@@ -1888,7 +1889,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 2287
+      "avgResponseMs": 2229
     },
     "features": {
       "api": true,
@@ -1959,7 +1960,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 383
+      "avgResponseMs": 394
     },
     "features": {
       "api": true,
@@ -2040,7 +2041,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 356
+      "avgResponseMs": 354
     },
     "features": {
       "api": true,
@@ -2085,7 +2086,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.17,
-      "avgResponseMs": 355
+      "avgResponseMs": 354
     },
     "features": {
       "api": true,
@@ -2138,7 +2139,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.17,
-      "avgResponseMs": 2871
+      "avgResponseMs": 2872
     },
     "features": {
       "api": false,
@@ -2177,13 +2178,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1564,
+      "serviceCount": 1565,
       "categoryCount": 20,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 377
+      "avgResponseMs": 378
     },
     "features": {
       "api": true,
@@ -2249,7 +2250,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 191
+      "avgResponseMs": 197
     },
     "features": {
       "api": false,
@@ -2294,7 +2295,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 385
+      "avgResponseMs": 384
     },
     "features": {
       "api": true,
@@ -2339,7 +2340,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 351
+      "avgResponseMs": 354
     },
     "features": {
       "api": true,
@@ -2384,7 +2385,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 389
+      "avgResponseMs": 388
     },
     "features": {
       "api": true,
@@ -2431,13 +2432,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 448,
+      "serviceCount": 449,
       "categoryCount": 24,
       "cheapestPer1000": 0.0025
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 378
+      "avgResponseMs": 367
     },
     "features": {
       "api": true,
@@ -2504,8 +2505,8 @@
       "cheapestPer1000": 0.0021
     },
     "reliability": {
-      "uptimePct30d": 95.35,
-      "avgResponseMs": 1038
+      "uptimePct30d": 95.48,
+      "avgResponseMs": 941
     },
     "features": {
       "api": true,
@@ -2572,7 +2573,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.52,
-      "avgResponseMs": 1653
+      "avgResponseMs": 1649
     },
     "features": {
       "api": true,
@@ -2639,13 +2640,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 5200,
+      "serviceCount": 5195,
       "categoryCount": 15,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 415
+      "avgResponseMs": 421
     },
     "features": {
       "api": true,
@@ -2706,7 +2707,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 297
+      "avgResponseMs": 295
     },
     "features": {
       "api": true,
@@ -2751,7 +2752,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 394
+      "avgResponseMs": 392
     },
     "features": {
       "api": true,
@@ -2805,7 +2806,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 369
+      "avgResponseMs": 360
     },
     "features": {
       "api": true,
@@ -2850,7 +2851,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 362
+      "avgResponseMs": 366
     },
     "features": {
       "api": true,
@@ -2900,7 +2901,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 379
+      "avgResponseMs": 376
     },
     "features": {
       "api": true,
@@ -2939,13 +2940,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 616,
+      "serviceCount": 633,
       "categoryCount": 15,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 342
+      "avgResponseMs": 350
     },
     "features": {
       "api": true,
@@ -3004,7 +3005,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 424
+      "avgResponseMs": 426
     },
     "features": {
       "api": true,
@@ -3047,13 +3048,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 20416,
+      "serviceCount": 20414,
       "categoryCount": 37,
       "cheapestPer1000": 0.00192
     },
     "reliability": {
-      "uptimePct30d": 98.37,
-      "avgResponseMs": 3451
+      "uptimePct30d": 98.36,
+      "avgResponseMs": 3382
     },
     "features": {
       "api": true,
@@ -3128,13 +3129,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 369,
+      "serviceCount": 370,
       "categoryCount": 12,
-      "cheapestPer1000": 0.0263851
+      "cheapestPer1000": 0.0262357
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1099
+      "avgResponseMs": 1096
     },
     "features": {
       "api": true,
@@ -3184,13 +3185,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1553,
+      "serviceCount": 1550,
       "categoryCount": 12,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 315
+      "avgResponseMs": 318
     },
     "features": {
       "api": true,
@@ -3251,7 +3252,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 326
+      "avgResponseMs": 323
     },
     "features": {
       "api": true,
@@ -3300,13 +3301,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1005,
-      "categoryCount": 7,
+      "serviceCount": 1009,
+      "categoryCount": 8,
       "cheapestPer1000": 0.0022
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 373
+      "avgResponseMs": 368
     },
     "features": {
       "api": true,
@@ -3331,7 +3332,8 @@
       "instagram",
       "youtube",
       "telegram",
-      "threads"
+      "threads",
+      "whatsapp"
     ],
     "languages": [],
     "listedSince": "2026-12-20T06:40:16.000Z"
@@ -3351,13 +3353,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 440,
+      "serviceCount": 438,
       "categoryCount": 18,
-      "cheapestPer1000": 0.00201564
+      "cheapestPer1000": 0.00180417
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 459
+      "avgResponseMs": 484
     },
     "features": {
       "api": true,
@@ -3419,7 +3421,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 492
+      "avgResponseMs": 494
     },
     "features": {
       "api": false,
@@ -3467,7 +3469,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 340
+      "avgResponseMs": 336
     },
     "features": {
       "api": true,
@@ -3517,7 +3519,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 314
+      "avgResponseMs": 316
     },
     "features": {
       "api": true,
@@ -3562,7 +3564,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1271
+      "avgResponseMs": 1313
     },
     "features": {
       "api": true,
@@ -3658,11 +3660,11 @@
     "catalogue": {
       "serviceCount": 774,
       "categoryCount": 19,
-      "cheapestPer1000": 0.00195961
+      "cheapestPer1000": 0.00195901
     },
     "reliability": {
-      "uptimePct30d": 98.67,
-      "avgResponseMs": 1741
+      "uptimePct30d": 98.85,
+      "avgResponseMs": 1668
     },
     "features": {
       "api": true,
@@ -3725,7 +3727,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 410
+      "avgResponseMs": 411
     },
     "features": {
       "api": true,
@@ -3782,7 +3784,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 376
+      "avgResponseMs": 377
     },
     "features": {
       "api": true,
@@ -3827,7 +3829,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 265
+      "avgResponseMs": 397
     },
     "features": {
       "api": true,
@@ -3917,13 +3919,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1133,
+      "serviceCount": 1132,
       "categoryCount": 15,
       "cheapestPer1000": 0.009
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 379
+      "avgResponseMs": 373
     },
     "features": {
       "api": true,
@@ -3983,11 +3985,11 @@
     "catalogue": {
       "serviceCount": 17,
       "categoryCount": 1,
-      "cheapestPer1000": 0.00415926
+      "cheapestPer1000": 0.00179777
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 319
+      "avgResponseMs": 318
     },
     "features": {
       "api": true,
@@ -4032,7 +4034,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.16,
-      "avgResponseMs": 762
+      "avgResponseMs": 768
     },
     "features": {
       "api": true,
@@ -4081,7 +4083,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 327
+      "avgResponseMs": 314
     },
     "features": {
       "api": true,
@@ -4125,13 +4127,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 35,
-      "categoryCount": 3,
-      "cheapestPer1000": 0.0816
+      "serviceCount": 37,
+      "categoryCount": 4,
+      "cheapestPer1000": 0.055
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 387
+      "avgResponseMs": 384
     },
     "features": {
       "api": true,
@@ -4154,6 +4156,7 @@
     "platforms": [
       "instagram",
       "tiktok",
+      "youtube",
       "facebook"
     ],
     "languages": [
@@ -4176,13 +4179,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 5307,
+      "serviceCount": 5305,
       "categoryCount": 15,
       "cheapestPer1000": 0.0333
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1370
+      "avgResponseMs": 1273
     },
     "features": {
       "api": true,
@@ -4244,7 +4247,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 424
+      "avgResponseMs": 426
     },
     "features": {
       "api": true,
@@ -4300,13 +4303,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2428,
+      "serviceCount": 2431,
       "categoryCount": 22,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 392
+      "avgResponseMs": 393
     },
     "features": {
       "api": true,
@@ -4327,8 +4330,8 @@
     "platforms": [
       "facebook",
       "tiktok",
-      "youtube",
       "instagram",
+      "youtube",
       "telegram",
       "linkedin",
       "twitter",
@@ -4417,7 +4420,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 671
+      "avgResponseMs": 684
     },
     "features": {
       "api": false,
@@ -4462,7 +4465,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 329
+      "avgResponseMs": 334
     },
     "features": {
       "api": true,
@@ -4503,11 +4506,11 @@
     "catalogue": {
       "serviceCount": 171,
       "categoryCount": 7,
-      "cheapestPer1000": 0.0633561
+      "cheapestPer1000": 0.0633367
     },
     "reliability": {
-      "uptimePct30d": 98.43,
-      "avgResponseMs": 869
+      "uptimePct30d": 98.56,
+      "avgResponseMs": 864
     },
     "features": {
       "api": true,
@@ -4552,13 +4555,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 4184,
+      "serviceCount": 4306,
       "categoryCount": 30,
       "cheapestPer1000": 0.0019
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1304
+      "avgResponseMs": 1280
     },
     "features": {
       "api": true,
@@ -4626,13 +4629,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 3052,
+      "serviceCount": 3051,
       "categoryCount": 18,
-      "cheapestPer1000": 0.0026
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 356
+      "avgResponseMs": 358
     },
     "features": {
       "api": true,
@@ -4690,13 +4693,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 4626,
+      "serviceCount": 4785,
       "categoryCount": 30,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 802
+      "avgResponseMs": 798
     },
     "features": {
       "api": true,
@@ -4771,13 +4774,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 0,
-      "categoryCount": 0,
-      "cheapestPer1000": null
+      "serviceCount": 12,
+      "categoryCount": 3,
+      "cheapestPer1000": 1.3
     },
     "reliability": {
-      "uptimePct30d": 70.73,
-      "avgResponseMs": 166
+      "uptimePct30d": 68.78,
+      "avgResponseMs": 162
     },
     "features": {
       "api": true,
@@ -4795,7 +4798,11 @@
       "mcp": null
     },
     "paymentMethods": [],
-    "platforms": [],
+    "platforms": [
+      "instagram",
+      "youtube",
+      "facebook"
+    ],
     "languages": [],
     "listedSince": "2026-11-10T23:13:45.000Z"
   },
@@ -4816,7 +4823,7 @@
     "catalogue": {
       "serviceCount": 899,
       "categoryCount": 15,
-      "cheapestPer1000": 0.00225341
+      "cheapestPer1000": 0.00183665
     },
     "reliability": {
       "uptimePct30d": 100,
@@ -4918,13 +4925,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 1358,
+      "serviceCount": 1361,
       "categoryCount": 36,
-      "cheapestPer1000": 0.3605
+      "cheapestPer1000": 0.3565
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 436
+      "avgResponseMs": 451
     },
     "features": {
       "api": true,
@@ -4998,13 +5005,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 5073,
+      "serviceCount": 5687,
       "categoryCount": 13,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 326
+      "avgResponseMs": 321
     },
     "features": {
       "api": true,
@@ -5059,13 +5066,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1918,
+      "serviceCount": 1915,
       "categoryCount": 25,
       "cheapestPer1000": 0.01
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 354
+      "avgResponseMs": 358
     },
     "features": {
       "api": true,
@@ -5130,9 +5137,9 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 7127,
+      "serviceCount": 7038,
       "categoryCount": 28,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 99.59,
@@ -5208,7 +5215,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 370
+      "avgResponseMs": 369
     },
     "features": {
       "api": true,
@@ -5252,8 +5259,8 @@
       "cheapestPer1000": null
     },
     "reliability": {
-      "uptimePct30d": 100,
-      "avgResponseMs": 378
+      "uptimePct30d": 97.52,
+      "avgResponseMs": 384
     },
     "features": {
       "api": true,
@@ -5294,11 +5301,11 @@
     "catalogue": {
       "serviceCount": 215,
       "categoryCount": 10,
-      "cheapestPer1000": 0.003058
+      "cheapestPer1000": 0.001869
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 5593
+      "avgResponseMs": 5557
     },
     "features": {
       "api": true,
@@ -5352,7 +5359,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 593
+      "avgResponseMs": 596
     },
     "features": {
       "api": false,
@@ -5399,7 +5406,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 323
+      "avgResponseMs": 317
     },
     "features": {
       "api": true,
@@ -5444,7 +5451,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 485
+      "avgResponseMs": 482
     },
     "features": {
       "api": true,
@@ -5569,11 +5576,11 @@
     "catalogue": {
       "serviceCount": 4938,
       "categoryCount": 14,
-      "cheapestPer1000": 0.00195
+      "cheapestPer1000": 0.00182
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 3067
+      "avgResponseMs": 3295
     },
     "features": {
       "api": true,
@@ -5631,7 +5638,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 365
+      "avgResponseMs": 367
     },
     "features": {
       "api": true,
@@ -5723,13 +5730,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2064,
+      "serviceCount": 2059,
       "categoryCount": 26,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 385
+      "avgResponseMs": 390
     },
     "features": {
       "api": true,
@@ -5806,7 +5813,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 335
+      "avgResponseMs": 336
     },
     "features": {
       "api": true,
@@ -5845,13 +5852,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 8385,
+      "serviceCount": 8381,
       "categoryCount": 39,
       "cheapestPer1000": 0.0126
     },
     "reliability": {
       "uptimePct30d": 99.59,
-      "avgResponseMs": 1273
+      "avgResponseMs": 1248
     },
     "features": {
       "api": true,
@@ -5928,13 +5935,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 7900,
+      "serviceCount": 7882,
       "categoryCount": 36,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 98.35,
-      "avgResponseMs": 792
+      "avgResponseMs": 793
     },
     "features": {
       "api": true,
@@ -6014,7 +6021,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 280
+      "avgResponseMs": 281
     },
     "features": {
       "api": true,
@@ -6054,13 +6061,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 3145,
+      "serviceCount": 3126,
       "categoryCount": 17,
       "cheapestPer1000": 0.0021
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 2080
+      "avgResponseMs": 2077
     },
     "features": {
       "api": true,
@@ -6121,7 +6128,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 2682
+      "avgResponseMs": 2379
     },
     "features": {
       "api": true,
@@ -6199,7 +6206,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 612
+      "avgResponseMs": 606
     },
     "features": {
       "api": true,
@@ -6272,9 +6279,9 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 25,
+      "serviceCount": 23,
       "categoryCount": 3,
-      "cheapestPer1000": 0.0527701
+      "cheapestPer1000": 0.0524714
     },
     "reliability": {
       "uptimePct30d": 100,
@@ -6325,7 +6332,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 966
+      "avgResponseMs": 972
     },
     "features": {
       "api": false,
@@ -6364,13 +6371,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 910,
+      "serviceCount": 914,
       "categoryCount": 20,
-      "cheapestPer1000": 0.0022
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
-      "uptimePct30d": 99.17,
-      "avgResponseMs": 240
+      "uptimePct30d": 99.59,
+      "avgResponseMs": 239
     },
     "features": {
       "api": true,
@@ -6405,11 +6412,11 @@
       "telegram",
       "twitch",
       "linkedin",
+      "whatsapp",
       "threads",
       "spotify",
       "snapchat",
       "reddit",
-      "whatsapp",
       "discord",
       "soundcloud",
       "pinterest",
@@ -6442,7 +6449,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 669
+      "avgResponseMs": 660
     },
     "features": {
       "api": true,
@@ -6545,7 +6552,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 279
+      "avgResponseMs": 278
     },
     "features": {
       "api": true,
@@ -6593,7 +6600,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 394
+      "avgResponseMs": 377
     },
     "features": {
       "api": true,
@@ -6638,7 +6645,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 351
+      "avgResponseMs": 353
     },
     "features": {
       "api": true,
@@ -6723,7 +6730,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 192
+      "avgResponseMs": 190
     },
     "features": {
       "api": false,
@@ -6768,7 +6775,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 948
+      "avgResponseMs": 953
     },
     "features": {
       "api": true,
@@ -6809,11 +6816,11 @@
     "catalogue": {
       "serviceCount": 370,
       "categoryCount": 9,
-      "cheapestPer1000": 0.0253956
+      "cheapestPer1000": 0.0254334
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 383
+      "avgResponseMs": 377
     },
     "features": {
       "api": true,
@@ -6903,9 +6910,9 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 4211,
+      "serviceCount": 4190,
       "categoryCount": 14,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 99.58,
@@ -6969,7 +6976,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 383
+      "avgResponseMs": 388
     },
     "features": {
       "api": true,
@@ -7020,11 +7027,11 @@
     "catalogue": {
       "serviceCount": 66,
       "categoryCount": 6,
-      "cheapestPer1000": 0.212585
+      "cheapestPer1000": 0.212079
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 405
+      "avgResponseMs": 402
     },
     "features": {
       "api": true,
@@ -7068,13 +7075,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 175,
+      "serviceCount": 176,
       "categoryCount": 4,
-      "cheapestPer1000": 0.00764024
+      "cheapestPer1000": 0.00763776
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1196
+      "avgResponseMs": 1182
     },
     "features": {
       "api": true,
@@ -7122,7 +7129,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1248
+      "avgResponseMs": 826
     },
     "features": {
       "api": true,
@@ -7249,7 +7256,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 2392
+      "avgResponseMs": 2388
     },
     "features": {
       "api": true,
@@ -7295,13 +7302,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 4949,
+      "serviceCount": 4902,
       "categoryCount": 14,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 99.18,
-      "avgResponseMs": 2255
+      "avgResponseMs": 2272
     },
     "features": {
       "api": true,
@@ -7364,11 +7371,11 @@
     "catalogue": {
       "serviceCount": 4916,
       "categoryCount": 14,
-      "cheapestPer1000": 0.00195
+      "cheapestPer1000": 0.00182
     },
     "reliability": {
-      "uptimePct30d": 96.59,
-      "avgResponseMs": 5707
+      "uptimePct30d": 93.62,
+      "avgResponseMs": 5670
     },
     "features": {
       "api": true,
@@ -7429,13 +7436,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 4966,
+      "serviceCount": 4968,
       "categoryCount": 14,
       "cheapestPer1000": 0.00195
     },
     "reliability": {
-      "uptimePct30d": 96.8,
-      "avgResponseMs": 7861
+      "uptimePct30d": 94.89,
+      "avgResponseMs": 9730
     },
     "features": {
       "api": true,
@@ -7502,7 +7509,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 387
+      "avgResponseMs": 384
     },
     "features": {
       "api": true,
@@ -7545,7 +7552,7 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 922,
+      "serviceCount": 921,
       "categoryCount": 19,
       "cheapestPer1000": 0.01
     },
@@ -7616,7 +7623,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 277
+      "avgResponseMs": 278
     },
     "features": {
       "api": true,
@@ -7663,7 +7670,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.17,
-      "avgResponseMs": 366
+      "avgResponseMs": 367
     },
     "features": {
       "api": true,
@@ -7704,11 +7711,11 @@
     "catalogue": {
       "serviceCount": 74,
       "categoryCount": 8,
-      "cheapestPer1000": 0.314588
+      "cheapestPer1000": 0.314546
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 645
+      "avgResponseMs": 616
     },
     "features": {
       "api": true,
@@ -7842,13 +7849,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 221,
+      "serviceCount": 220,
       "categoryCount": 2,
       "cheapestPer1000": 0.031
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 357
+      "avgResponseMs": 359
     },
     "features": {
       "api": true,
@@ -7903,7 +7910,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 368
+      "avgResponseMs": 379
     },
     "features": {
       "api": true,
@@ -7947,13 +7954,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 7445,
+      "serviceCount": 7443,
       "categoryCount": 29,
-      "cheapestPer1000": 0.002
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 350
+      "avgResponseMs": 347
     },
     "features": {
       "api": true,
@@ -8067,13 +8074,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1700,
+      "serviceCount": 1697,
       "categoryCount": 22,
       "cheapestPer1000": 0.0019
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 379
+      "avgResponseMs": 382
     },
     "features": {
       "api": true,
@@ -8149,7 +8156,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 348
+      "avgResponseMs": 349
     },
     "features": {
       "api": true,
@@ -8193,8 +8200,8 @@
       "cheapestPer1000": 0.0108
     },
     "reliability": {
-      "uptimePct30d": 99.03,
-      "avgResponseMs": 513
+      "uptimePct30d": 99.51,
+      "avgResponseMs": 511
     },
     "features": {
       "api": true,
@@ -8252,7 +8259,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 349
+      "avgResponseMs": 330
     },
     "features": {
       "api": true,
@@ -8297,7 +8304,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 275
+      "avgResponseMs": 277
     },
     "features": {
       "api": true,
@@ -8346,7 +8353,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.51,
-      "avgResponseMs": 559
+      "avgResponseMs": 570
     },
     "features": {
       "api": true,
@@ -8395,13 +8402,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 681,
+      "serviceCount": 677,
       "categoryCount": 15,
-      "cheapestPer1000": 0.002
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 98.33,
-      "avgResponseMs": 1082
+      "avgResponseMs": 1061
     },
     "features": {
       "api": true,
@@ -8464,8 +8471,8 @@
       "cheapestPer1000": null
     },
     "reliability": {
-      "uptimePct30d": 76.62,
-      "avgResponseMs": 250
+      "uptimePct30d": 74.03,
+      "avgResponseMs": 243
     },
     "features": {
       "api": false,
@@ -8510,7 +8517,7 @@
     },
     "reliability": {
       "uptimePct30d": 97.5,
-      "avgResponseMs": 1183
+      "avgResponseMs": 1173
     },
     "features": {
       "api": true,
@@ -8549,13 +8556,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 4462,
+      "serviceCount": 4476,
       "categoryCount": 27,
       "cheapestPer1000": 0.0023
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 369
+      "avgResponseMs": 366
     },
     "features": {
       "api": true,
@@ -8632,7 +8639,7 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 590,
+      "serviceCount": 591,
       "categoryCount": 18,
       "cheapestPer1000": 0.01
     },
@@ -8698,13 +8705,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2996,
+      "serviceCount": 2986,
       "categoryCount": 18,
       "cheapestPer1000": 0.01
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 512
+      "avgResponseMs": 508
     },
     "features": {
       "api": true,
@@ -8746,6 +8753,52 @@
     "listedSince": "2026-11-22T17:11:57.000Z"
   },
   {
+    "slug": "smmalos",
+    "name": "smmalos",
+    "domain": "smmalos.com",
+    "website": "https://smmalos.com",
+    "url": "https://panelcompare.com/smm-panels/smmalos",
+    "status": "active",
+    "countryCode": null,
+    "currency": "USD",
+    "minDeposit": null,
+    "software": {
+      "name": "unknown",
+      "confidence": null
+    },
+    "catalogue": {
+      "serviceCount": 10,
+      "categoryCount": 2,
+      "cheapestPer1000": 0.76
+    },
+    "reliability": {
+      "uptimePct30d": 100,
+      "avgResponseMs": 1982
+    },
+    "features": {
+      "api": true,
+      "childPanel": null,
+      "dripFeed": false,
+      "refill": false,
+      "refillDays": 0,
+      "cancelButton": false,
+      "geoTargeting": false,
+      "subscriptions": null,
+      "ticketSupport": null,
+      "liveChat": null,
+      "emailSupport": null,
+      "massOrder": null,
+      "mcp": null
+    },
+    "paymentMethods": [],
+    "platforms": [
+      "tiktok",
+      "spotify"
+    ],
+    "languages": [],
+    "listedSince": "2027-01-01T23:26:03.000Z"
+  },
+  {
     "slug": "smmarab",
     "name": "SMMArab",
     "domain": "smmarab.com",
@@ -8766,7 +8819,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 312
+      "avgResponseMs": 310
     },
     "features": {
       "api": false,
@@ -8853,13 +8906,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 105,
+      "serviceCount": 107,
       "categoryCount": 7,
-      "cheapestPer1000": 0.427683
+      "cheapestPer1000": 0.352822
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 370
+      "avgResponseMs": 372
     },
     "features": {
       "api": true,
@@ -8975,7 +9028,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 457
+      "avgResponseMs": 448
     },
     "features": {
       "api": true,
@@ -9047,7 +9100,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 372
+      "avgResponseMs": 366
     },
     "features": {
       "api": true,
@@ -9102,11 +9155,11 @@
     "catalogue": {
       "serviceCount": 8409,
       "categoryCount": 18,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 322
+      "avgResponseMs": 320
     },
     "features": {
       "api": true,
@@ -9170,7 +9223,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 348
+      "avgResponseMs": 347
     },
     "features": {
       "api": true,
@@ -9209,13 +9262,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 785,
+      "serviceCount": 784,
       "categoryCount": 22,
       "cheapestPer1000": 0.0021
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 435
+      "avgResponseMs": 441
     },
     "features": {
       "api": true,
@@ -9277,13 +9330,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 4963,
+      "serviceCount": 4938,
       "categoryCount": 27,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 381
+      "avgResponseMs": 384
     },
     "features": {
       "api": true,
@@ -9352,11 +9405,11 @@
     "catalogue": {
       "serviceCount": 1176,
       "categoryCount": 30,
-      "cheapestPer1000": 0.00944579
+      "cheapestPer1000": 0.00945536
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 401
+      "avgResponseMs": 403
     },
     "features": {
       "api": true,
@@ -9430,7 +9483,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 366
+      "avgResponseMs": 365
     },
     "features": {
       "api": true,
@@ -9473,7 +9526,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 319
+      "avgResponseMs": 316
     },
     "features": {
       "api": true,
@@ -9518,7 +9571,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 401
+      "avgResponseMs": 393
     },
     "features": {
       "api": false,
@@ -9557,13 +9610,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 8567,
+      "serviceCount": 8618,
       "categoryCount": 26,
-      "cheapestPer1000": 0.00196728
+      "cheapestPer1000": 0.00180502
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 200
+      "avgResponseMs": 210
     },
     "features": {
       "api": true,
@@ -9636,7 +9689,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 415
+      "avgResponseMs": 416
     },
     "features": {
       "api": true,
@@ -9677,13 +9730,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 405,
+      "serviceCount": 408,
       "categoryCount": 9,
-      "cheapestPer1000": 0.00231052
+      "cheapestPer1000": 0.00231114
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1123
+      "avgResponseMs": 1094
     },
     "features": {
       "api": true,
@@ -9736,7 +9789,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 361
+      "avgResponseMs": 360
     },
     "features": {
       "api": true,
@@ -9793,13 +9846,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 4252,
+      "serviceCount": 4227,
       "categoryCount": 14,
-      "cheapestPer1000": 0.00192
+      "cheapestPer1000": 0.00182
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 354
+      "avgResponseMs": 350
     },
     "features": {
       "api": true,
@@ -9820,17 +9873,17 @@
     "platforms": [
       "facebook",
       "tiktok",
-      "twitter",
       "instagram",
       "whatsapp",
       "youtube",
       "telegram",
-      "linkedin",
+      "twitch",
       "kick",
+      "website-traffic",
+      "twitter",
+      "linkedin",
       "likee",
       "reviews",
-      "twitch",
-      "website-traffic",
       "spotify"
     ],
     "languages": [],
@@ -9857,7 +9910,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 692
+      "avgResponseMs": 447
     },
     "features": {
       "api": true,
@@ -9914,7 +9967,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 339
+      "avgResponseMs": 341
     },
     "features": {
       "api": true,
@@ -9961,7 +10014,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 347
+      "avgResponseMs": 344
     },
     "features": {
       "api": true,
@@ -10031,13 +10084,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1065,
+      "serviceCount": 1064,
       "categoryCount": 13,
       "cheapestPer1000": 0.003
     },
     "reliability": {
       "uptimePct30d": 99.17,
-      "avgResponseMs": 344
+      "avgResponseMs": 341
     },
     "features": {
       "api": true,
@@ -10092,11 +10145,11 @@
     "catalogue": {
       "serviceCount": 521,
       "categoryCount": 12,
-      "cheapestPer1000": 0.00213295
+      "cheapestPer1000": 0.00213613
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 349
+      "avgResponseMs": 357
     },
     "features": {
       "api": true,
@@ -10152,7 +10205,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 377
+      "avgResponseMs": 380
     },
     "features": {
       "api": true,
@@ -10209,7 +10262,7 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 5695,
+      "serviceCount": 5652,
       "categoryCount": 18,
       "cheapestPer1000": 0.0021
     },
@@ -10271,13 +10324,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 2226,
+      "serviceCount": 2225,
       "categoryCount": 29,
-      "cheapestPer1000": 0.00703602
+      "cheapestPer1000": 0.00699619
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 515
+      "avgResponseMs": 507
     },
     "features": {
       "api": true,
@@ -10346,13 +10399,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 777,
+      "serviceCount": 779,
       "categoryCount": 14,
-      "cheapestPer1000": 0.0026
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 390
+      "avgResponseMs": 398
     },
     "features": {
       "api": true,
@@ -10466,11 +10519,11 @@
     "catalogue": {
       "serviceCount": 17,
       "categoryCount": 1,
-      "cheapestPer1000": 0.00415926
+      "cheapestPer1000": 0.00179777
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 412
+      "avgResponseMs": 415
     },
     "features": {
       "api": true,
@@ -10515,7 +10568,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 279
+      "avgResponseMs": 281
     },
     "features": {
       "api": true,
@@ -10554,13 +10607,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 875,
+      "serviceCount": 878,
       "categoryCount": 11,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 351
+      "avgResponseMs": 347
     },
     "features": {
       "api": true,
@@ -10609,13 +10662,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 1025,
+      "serviceCount": 1024,
       "categoryCount": 7,
       "cheapestPer1000": 0.01
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 334
+      "avgResponseMs": 337
     },
     "features": {
       "api": true,
@@ -10660,13 +10713,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2821,
+      "serviceCount": 2812,
       "categoryCount": 11,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 409
+      "avgResponseMs": 407
     },
     "features": {
       "api": true,
@@ -10715,13 +10768,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 5807,
+      "serviceCount": 5806,
       "categoryCount": 27,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 377
+      "avgResponseMs": 376
     },
     "features": {
       "api": true,
@@ -10794,7 +10847,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 342
+      "avgResponseMs": 343
     },
     "features": {
       "api": true,
@@ -10839,7 +10892,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 356
+      "avgResponseMs": 322
     },
     "features": {
       "api": true,
@@ -10883,13 +10936,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 2057,
+      "serviceCount": 2056,
       "categoryCount": 18,
       "cheapestPer1000": 0.0025
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 419
+      "avgResponseMs": 422
     },
     "features": {
       "api": true,
@@ -10951,7 +11004,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 411
+      "avgResponseMs": 406
     },
     "features": {
       "api": true,
@@ -11001,7 +11054,7 @@
     },
     "reliability": {
       "uptimePct30d": 96.67,
-      "avgResponseMs": 378
+      "avgResponseMs": 377
     },
     "features": {
       "api": true,
@@ -11049,13 +11102,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 1302,
+      "serviceCount": 1303,
       "categoryCount": 9,
       "cheapestPer1000": 0.003
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 618
+      "avgResponseMs": 629
     },
     "features": {
       "api": true,
@@ -11102,13 +11155,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 5974,
+      "serviceCount": 5976,
       "categoryCount": 33,
-      "cheapestPer1000": 0.008
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 369
+      "avgResponseMs": 354
     },
     "features": {
       "api": true,
@@ -11134,38 +11187,38 @@
     ],
     "platforms": [
       "instagram",
-      "youtube",
-      "threads",
-      "facebook",
-      "twitter",
-      "linkedin",
-      "tiktok",
-      "spotify",
-      "twitch",
-      "soundcloud",
-      "pinterest",
       "snapchat",
+      "pinterest",
       "reddit",
-      "clubhouse",
-      "vimeo",
+      "twitter",
       "audiomack",
-      "shazam",
+      "tiktok",
+      "youtube",
+      "facebook",
+      "linkedin",
       "rumble",
-      "telegram",
-      "website-traffic",
+      "soundcloud",
       "vk",
       "discord",
+      "spotify",
       "kick",
+      "twitch",
       "quora",
       "apple-music",
       "deezer",
       "whatsapp",
-      "app-stores",
-      "line",
-      "mixcloud",
-      "medium",
+      "threads",
+      "website-traffic",
       "likee",
-      "github"
+      "github",
+      "line",
+      "app-stores",
+      "clubhouse",
+      "vimeo",
+      "shazam",
+      "telegram",
+      "mixcloud",
+      "medium"
     ],
     "languages": [
       "en"
@@ -11187,13 +11240,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 1994,
-      "categoryCount": 12,
+      "serviceCount": 1966,
+      "categoryCount": 13,
       "cheapestPer1000": 0.002
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 459
+      "avgResponseMs": 451
     },
     "features": {
       "api": true,
@@ -11223,7 +11276,8 @@
       "threads",
       "whatsapp",
       "linkedin",
-      "roblox"
+      "roblox",
+      "website-traffic"
     ],
     "languages": [],
     "listedSince": "2026-12-26T06:02:40.000Z"
@@ -11249,7 +11303,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 378
+      "avgResponseMs": 382
     },
     "features": {
       "api": true,
@@ -11300,7 +11354,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 334
+      "avgResponseMs": 329
     },
     "features": {
       "api": true,
@@ -11345,7 +11399,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 404
+      "avgResponseMs": 400
     },
     "features": {
       "api": true,
@@ -11399,11 +11453,11 @@
     "catalogue": {
       "serviceCount": 4860,
       "categoryCount": 14,
-      "cheapestPer1000": 0.00195
+      "cheapestPer1000": 0.00182
     },
     "reliability": {
-      "uptimePct30d": 70.5,
-      "avgResponseMs": 4234
+      "uptimePct30d": 68.87,
+      "avgResponseMs": 4271
     },
     "features": {
       "api": true,
@@ -11464,13 +11518,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 2473,
+      "serviceCount": 2469,
       "categoryCount": 22,
       "cheapestPer1000": 0.0026
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 395
+      "avgResponseMs": 400
     },
     "features": {
       "api": true,
@@ -11538,7 +11592,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 375
+      "avgResponseMs": 380
     },
     "features": {
       "api": true,
@@ -11583,7 +11637,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 912
+      "avgResponseMs": 886
     },
     "features": {
       "api": true,
@@ -11628,7 +11682,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 365
+      "avgResponseMs": 367
     },
     "features": {
       "api": true,
@@ -11712,13 +11766,13 @@
       "confidence": "medium"
     },
     "catalogue": {
-      "serviceCount": 6700,
+      "serviceCount": 6713,
       "categoryCount": 28,
       "cheapestPer1000": 0.01
     },
     "reliability": {
-      "uptimePct30d": 98.76,
-      "avgResponseMs": 642
+      "uptimePct30d": 98.34,
+      "avgResponseMs": 637
     },
     "features": {
       "api": true,
@@ -11791,7 +11845,7 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 4313,
+      "serviceCount": 4314,
       "categoryCount": 29,
       "cheapestPer1000": 0.002
     },
@@ -11866,13 +11920,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 28,
+      "serviceCount": 29,
       "categoryCount": 8,
       "cheapestPer1000": 0.01
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 423
+      "avgResponseMs": 426
     },
     "features": {
       "api": true,
@@ -11911,6 +11965,61 @@
     "listedSince": "2026-11-13T08:59:06.000Z"
   },
   {
+    "slug": "sponsorglobal",
+    "name": "SponsorGlobal",
+    "domain": "sponsorglobal.ai",
+    "website": "https://sponsorglobal.ai",
+    "url": "https://panelcompare.com/smm-panels/sponsorglobal",
+    "status": "active",
+    "countryCode": null,
+    "currency": "USD",
+    "minDeposit": null,
+    "software": {
+      "name": "unknown",
+      "confidence": null
+    },
+    "catalogue": {
+      "serviceCount": 1222,
+      "categoryCount": 11,
+      "cheapestPer1000": 0.00187
+    },
+    "reliability": {
+      "uptimePct30d": 100,
+      "avgResponseMs": 732
+    },
+    "features": {
+      "api": true,
+      "childPanel": null,
+      "dripFeed": true,
+      "refill": true,
+      "refillDays": 0,
+      "cancelButton": true,
+      "geoTargeting": true,
+      "subscriptions": null,
+      "ticketSupport": null,
+      "liveChat": null,
+      "emailSupport": null,
+      "massOrder": null,
+      "mcp": null
+    },
+    "paymentMethods": [],
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "threads",
+      "facebook",
+      "telegram",
+      "twitter",
+      "twitch",
+      "kick",
+      "spotify",
+      "youtube",
+      "whatsapp"
+    ],
+    "languages": [],
+    "listedSince": "2027-01-02T00:07:02.000Z"
+  },
+  {
     "slug": "tajsmmpanel",
     "name": "tajsmmpanel",
     "domain": "tajsmmpanel.com",
@@ -11927,11 +12036,11 @@
     "catalogue": {
       "serviceCount": 135,
       "categoryCount": 8,
-      "cheapestPer1000": 0.00888376
+      "cheapestPer1000": 0.008897
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 3456
+      "avgResponseMs": 4091
     },
     "features": {
       "api": true,
@@ -11983,7 +12092,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 206
+      "avgResponseMs": 205
     },
     "features": {
       "api": true,
@@ -12027,8 +12136,8 @@
       "cheapestPer1000": 0.0042
     },
     "reliability": {
-      "uptimePct30d": 99.43,
-      "avgResponseMs": 741
+      "uptimePct30d": 99.44,
+      "avgResponseMs": 716
     },
     "features": {
       "api": true,
@@ -12079,8 +12188,8 @@
       "cheapestPer1000": 0.0026205
     },
     "reliability": {
-      "uptimePct30d": 91.58,
-      "avgResponseMs": 442
+      "uptimePct30d": 86.92,
+      "avgResponseMs": 428
     },
     "features": {
       "api": false,
@@ -12142,13 +12251,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 910,
+      "serviceCount": 914,
       "categoryCount": 20,
-      "cheapestPer1000": 0.0022
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 549
+      "avgResponseMs": 535
     },
     "features": {
       "api": true,
@@ -12171,9 +12280,9 @@
       "instagram",
       "telegram",
       "twitter",
-      "facebook",
       "youtube",
       "website-traffic",
+      "facebook",
       "kick",
       "twitch",
       "whatsapp",
@@ -12212,7 +12321,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 738
+      "avgResponseMs": 733
     },
     "features": {
       "api": true,
@@ -12255,11 +12364,11 @@
     "catalogue": {
       "serviceCount": 1864,
       "categoryCount": 10,
-      "cheapestPer1000": 0.025
+      "cheapestPer1000": 0.02
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 1402
+      "avgResponseMs": 1417
     },
     "features": {
       "api": true,
@@ -12309,11 +12418,11 @@
     "catalogue": {
       "serviceCount": 404,
       "categoryCount": 7,
-      "cheapestPer1000": 0.002
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 382
+      "avgResponseMs": 374
     },
     "features": {
       "api": true,
@@ -12366,7 +12475,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 268
+      "avgResponseMs": 263
     },
     "features": {
       "api": true,
@@ -12405,13 +12514,13 @@
       "confidence": null
     },
     "catalogue": {
-      "serviceCount": 910,
+      "serviceCount": 914,
       "categoryCount": 20,
-      "cheapestPer1000": 0.0022
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 512
+      "avgResponseMs": 500
     },
     "features": {
       "api": true,
@@ -12434,9 +12543,9 @@
       "instagram",
       "telegram",
       "twitter",
-      "facebook",
       "youtube",
       "website-traffic",
+      "facebook",
       "kick",
       "twitch",
       "whatsapp",
@@ -12475,7 +12584,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 550
+      "avgResponseMs": 538
     },
     "features": {
       "api": true,
@@ -12553,7 +12662,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 368
+      "avgResponseMs": 372
     },
     "features": {
       "api": true,
@@ -12652,7 +12761,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 466
+      "avgResponseMs": 470
     },
     "features": {
       "api": false,
@@ -12701,7 +12810,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.17,
-      "avgResponseMs": 1077
+      "avgResponseMs": 1073
     },
     "features": {
       "api": false,
@@ -12746,7 +12855,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 286
+      "avgResponseMs": 289
     },
     "features": {
       "api": true,
@@ -12803,11 +12912,11 @@
     "catalogue": {
       "serviceCount": 2185,
       "categoryCount": 7,
-      "cheapestPer1000": 0.00261942
+      "cheapestPer1000": 0.00187477
     },
     "reliability": {
-      "uptimePct30d": 99.5,
-      "avgResponseMs": 463
+      "uptimePct30d": 100,
+      "avgResponseMs": 365
     },
     "features": {
       "api": true,
@@ -12858,7 +12967,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 367
+      "avgResponseMs": 373
     },
     "features": {
       "api": true,
@@ -12899,11 +13008,11 @@
     "catalogue": {
       "serviceCount": 1433,
       "categoryCount": 16,
-      "cheapestPer1000": 0.0082
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 438
+      "avgResponseMs": 440
     },
     "features": {
       "api": true,
@@ -12965,7 +13074,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 498
+      "avgResponseMs": 466
     },
     "features": {
       "api": true,
@@ -13011,7 +13120,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 357
+      "avgResponseMs": 363
     },
     "features": {
       "api": true,
@@ -13066,7 +13175,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 387
+      "avgResponseMs": 393
     },
     "features": {
       "api": true,
@@ -13115,7 +13224,7 @@
     },
     "reliability": {
       "uptimePct30d": 99.17,
-      "avgResponseMs": 317
+      "avgResponseMs": 318
     },
     "features": {
       "api": true,
@@ -13160,7 +13269,7 @@
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 409
+      "avgResponseMs": 428
     },
     "features": {
       "api": true,
@@ -13183,6 +13292,73 @@
       "en"
     ],
     "listedSince": "2026-09-06T11:50:29.000Z"
+  },
+  {
+    "slug": "yahyasmm",
+    "name": "YahyaSMM",
+    "domain": "yahyasmm.shop",
+    "website": "https://yahyasmm.shop",
+    "url": "https://panelcompare.com/smm-panels/yahyasmm",
+    "status": "active",
+    "countryCode": null,
+    "currency": "USD",
+    "minDeposit": null,
+    "software": {
+      "name": "unknown",
+      "confidence": null
+    },
+    "catalogue": {
+      "serviceCount": 4446,
+      "categoryCount": 23,
+      "cheapestPer1000": 0.0019
+    },
+    "reliability": {
+      "uptimePct30d": 100,
+      "avgResponseMs": 935
+    },
+    "features": {
+      "api": true,
+      "childPanel": null,
+      "dripFeed": false,
+      "refill": true,
+      "refillDays": 0,
+      "cancelButton": true,
+      "geoTargeting": true,
+      "subscriptions": null,
+      "ticketSupport": null,
+      "liveChat": null,
+      "emailSupport": null,
+      "massOrder": null,
+      "mcp": null
+    },
+    "paymentMethods": [],
+    "platforms": [
+      "twitter",
+      "instagram",
+      "tiktok",
+      "telegram",
+      "youtube",
+      "facebook",
+      "whatsapp",
+      "twitch",
+      "snapchat",
+      "threads",
+      "pinterest",
+      "kick",
+      "spotify",
+      "linkedin",
+      "vk",
+      "discord",
+      "soundcloud",
+      "likee",
+      "reddit",
+      "website-traffic",
+      "deezer",
+      "clubhouse",
+      "quora"
+    ],
+    "languages": [],
+    "listedSince": "2027-01-01T14:21:53.000Z"
   },
   {
     "slug": "yoyomedia",
@@ -13244,13 +13420,13 @@
       "confidence": "high"
     },
     "catalogue": {
-      "serviceCount": 4544,
+      "serviceCount": 4522,
       "categoryCount": 14,
-      "cheapestPer1000": 0.0019
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 340
+      "avgResponseMs": 341
     },
     "features": {
       "api": true,
@@ -13351,11 +13527,11 @@
     "catalogue": {
       "serviceCount": 1557,
       "categoryCount": 14,
-      "cheapestPer1000": 0.002
+      "cheapestPer1000": 0.0018
     },
     "reliability": {
       "uptimePct30d": 100,
-      "avgResponseMs": 441
+      "avgResponseMs": 403
     },
     "features": {
       "api": true,
